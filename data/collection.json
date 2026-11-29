@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 366,
-  "updatedAt": "2026-11-29T02:26:17.339Z",
+  "totalPulls": 367,
+  "updatedAt": "2026-11-29T10:49:52.162Z",
   "lastPull": {
-    "id": 100,
-    "name": "voltorb",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/100.png",
+    "id": 300,
+    "name": "skitty",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/300.png",
     "types": [
-      "electric"
+      "normal"
     ],
-    "totalStats": 330,
+    "totalStats": 260,
     "grade": "N",
-    "pulledAt": "2026-11-29T02:26:17.339Z"
+    "pulledAt": "2026-11-29T10:49:52.162Z"
   },
   "pulls": [
+    {
+      "id": 300,
+      "name": "skitty",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/300.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 260,
+      "grade": "N",
+      "pulledAt": "2026-11-29T10:49:52.162Z"
+    },
     {
       "id": 100,
       "name": "voltorb",
@@ -114,18 +125,6 @@
       "totalStats": 478,
       "grade": "R",
       "pulledAt": "2026-11-26T14:17:58.704Z"
-    },
-    {
-      "id": 890,
-      "name": "eternatus",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/890.png",
-      "types": [
-        "poison",
-        "dragon"
-      ],
-      "totalStats": 690,
-      "grade": "SSR",
-      "pulledAt": "2026-11-26T04:29:26.342Z"
     }
   ],
   "pokemon": {
@@ -1561,10 +1560,10 @@
       "totalStats": 260,
       "grade": "N",
       "pulledAt": "2026-10-10T18:04:30.257Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-10T18:04:30.257Z",
-      "lastPulledAt": "2026-10-10T18:04:30.257Z"
+      "lastPulledAt": "2026-11-29T10:49:52.162Z"
     },
     "303": {
       "id": 303,

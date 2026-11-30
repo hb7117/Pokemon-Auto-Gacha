@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 369,
-  "updatedAt": "2026-11-30T01:05:56.819Z",
+  "totalPulls": 370,
+  "updatedAt": "2026-11-30T09:48:24.368Z",
   "lastPull": {
-    "id": 1000,
-    "name": "gholdengo",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1000.png",
+    "id": 700,
+    "name": "sylveon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/700.png",
     "types": [
-      "steel",
-      "ghost"
+      "fairy"
     ],
-    "totalStats": 550,
+    "totalStats": 525,
     "grade": "SR",
-    "pulledAt": "2026-11-30T01:05:56.819Z"
+    "pulledAt": "2026-11-30T09:48:24.368Z"
   },
   "pulls": [
+    {
+      "id": 700,
+      "name": "sylveon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/700.png",
+      "types": [
+        "fairy"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-11-30T09:48:24.368Z"
+    },
     {
       "id": 1000,
       "name": "gholdengo",
@@ -115,17 +125,6 @@
       "totalStats": 540,
       "grade": "SR",
       "pulledAt": "2026-11-27T14:49:11.787Z"
-    },
-    {
-      "id": 182,
-      "name": "bellossom",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/182.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 490,
-      "grade": "R",
-      "pulledAt": "2026-11-27T04:57:35.699Z"
     }
   ],
   "pokemon": {
@@ -3597,6 +3596,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-24T00:46:17.797Z",
       "lastPulledAt": "2026-11-24T00:46:17.797Z"
+    },
+    "700": {
+      "id": 700,
+      "name": "sylveon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/700.png",
+      "types": [
+        "fairy"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-11-30T09:48:24.368Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-11-30T09:48:24.368Z",
+      "lastPulledAt": "2026-11-30T09:48:24.368Z"
     },
     "701": {
       "id": 701,

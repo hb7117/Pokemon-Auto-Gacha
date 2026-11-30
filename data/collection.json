@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 370,
-  "updatedAt": "2026-11-30T09:48:24.368Z",
+  "totalPulls": 371,
+  "updatedAt": "2026-11-30T22:57:24.101Z",
   "lastPull": {
-    "id": 700,
-    "name": "sylveon",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/700.png",
+    "id": 872,
+    "name": "snom",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/872.png",
     "types": [
-      "fairy"
+      "ice",
+      "bug"
     ],
-    "totalStats": 525,
-    "grade": "SR",
-    "pulledAt": "2026-11-30T09:48:24.368Z"
+    "totalStats": 185,
+    "grade": "N",
+    "pulledAt": "2026-11-30T22:57:24.101Z"
   },
   "pulls": [
+    {
+      "id": 872,
+      "name": "snom",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/872.png",
+      "types": [
+        "ice",
+        "bug"
+      ],
+      "totalStats": 185,
+      "grade": "N",
+      "pulledAt": "2026-11-30T22:57:24.101Z"
+    },
     {
       "id": 700,
       "name": "sylveon",
@@ -114,17 +127,6 @@
       "totalStats": 250,
       "grade": "N",
       "pulledAt": "2026-11-27T23:01:09.454Z"
-    },
-    {
-      "id": 143,
-      "name": "snorlax",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 540,
-      "grade": "SR",
-      "pulledAt": "2026-11-27T14:49:11.787Z"
     }
   ],
   "pokemon": {
@@ -4428,10 +4430,10 @@
       "totalStats": 185,
       "grade": "N",
       "pulledAt": "2026-10-04T06:24:54.098Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-04T06:24:54.098Z",
-      "lastPulledAt": "2026-10-04T06:24:54.098Z"
+      "lastPulledAt": "2026-11-30T22:57:24.101Z"
     },
     "876": {
       "id": 876,

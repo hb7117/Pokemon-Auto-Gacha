@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 373,
-  "updatedAt": "2026-12-02T09:24:01.415Z",
+  "totalPulls": 374,
+  "updatedAt": "2026-12-03T11:54:26.481Z",
   "lastPull": {
-    "id": 448,
-    "name": "lucario",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/448.png",
+    "id": 24,
+    "name": "arbok",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/24.png",
     "types": [
-      "fighting",
-      "steel"
+      "poison"
     ],
-    "totalStats": 525,
-    "grade": "SR",
-    "pulledAt": "2026-12-02T09:24:01.415Z"
+    "totalStats": 448,
+    "grade": "R",
+    "pulledAt": "2026-12-03T11:54:26.481Z"
   },
   "pulls": [
+    {
+      "id": 24,
+      "name": "arbok",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/24.png",
+      "types": [
+        "poison"
+      ],
+      "totalStats": 448,
+      "grade": "R",
+      "pulledAt": "2026-12-03T11:54:26.481Z"
+    },
     {
       "id": 448,
       "name": "lucario",
@@ -118,17 +128,6 @@
       "totalStats": 314,
       "grade": "N",
       "pulledAt": "2026-11-28T21:25:11.389Z"
-    },
-    {
-      "id": 427,
-      "name": "buneary",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/427.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 350,
-      "grade": "N",
-      "pulledAt": "2026-11-28T13:41:33.114Z"
     }
   ],
   "pokemon": {
@@ -208,6 +207,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-24T13:38:10.960Z",
       "lastPulledAt": "2026-10-24T13:38:10.960Z"
+    },
+    "24": {
+      "id": 24,
+      "name": "arbok",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/24.png",
+      "types": [
+        "poison"
+      ],
+      "totalStats": 448,
+      "grade": "R",
+      "pulledAt": "2026-12-03T11:54:26.481Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-03T11:54:26.481Z",
+      "lastPulledAt": "2026-12-03T11:54:26.481Z"
     },
     "25": {
       "id": 25,

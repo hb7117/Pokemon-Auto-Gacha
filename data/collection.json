@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 374,
-  "updatedAt": "2026-12-03T11:54:26.481Z",
+  "totalPulls": 375,
+  "updatedAt": "2026-12-04T07:30:42.519Z",
   "lastPull": {
-    "id": 24,
-    "name": "arbok",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/24.png",
+    "id": 1010,
+    "name": "iron-leaves",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1010.png",
     "types": [
-      "poison"
+      "grass",
+      "psychic"
     ],
-    "totalStats": 448,
-    "grade": "R",
-    "pulledAt": "2026-12-03T11:54:26.481Z"
+    "totalStats": 590,
+    "grade": "SR",
+    "pulledAt": "2026-12-04T07:30:42.519Z"
   },
   "pulls": [
+    {
+      "id": 1010,
+      "name": "iron-leaves",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1010.png",
+      "types": [
+        "grass",
+        "psychic"
+      ],
+      "totalStats": 590,
+      "grade": "SR",
+      "pulledAt": "2026-12-04T07:30:42.519Z"
+    },
     {
       "id": 24,
       "name": "arbok",
@@ -117,17 +130,6 @@
       "totalStats": 330,
       "grade": "N",
       "pulledAt": "2026-11-29T02:26:17.339Z"
-    },
-    {
-      "id": 7,
-      "name": "squirtle",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 314,
-      "grade": "N",
-      "pulledAt": "2026-11-28T21:25:11.389Z"
     }
   ],
   "pokemon": {
@@ -5079,6 +5081,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-10T21:36:09.868Z",
       "lastPulledAt": "2026-10-10T21:36:09.868Z"
+    },
+    "1010": {
+      "id": 1010,
+      "name": "iron-leaves",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1010.png",
+      "types": [
+        "grass",
+        "psychic"
+      ],
+      "totalStats": 590,
+      "grade": "SR",
+      "pulledAt": "2026-12-04T07:30:42.519Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-04T07:30:42.519Z",
+      "lastPulledAt": "2026-12-04T07:30:42.519Z"
     },
     "1018": {
       "id": 1018,

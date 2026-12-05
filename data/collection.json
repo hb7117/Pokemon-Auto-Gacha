@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 378,
-  "updatedAt": "2026-12-05T04:37:17.505Z",
+  "totalPulls": 379,
+  "updatedAt": "2026-12-05T13:44:14.381Z",
   "lastPull": {
-    "id": 667,
-    "name": "litleo",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/667.png",
+    "id": 587,
+    "name": "emolga",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/587.png",
     "types": [
-      "fire",
-      "normal"
+      "electric",
+      "flying"
     ],
-    "totalStats": 369,
-    "grade": "N",
-    "pulledAt": "2026-12-05T04:37:17.505Z"
+    "totalStats": 428,
+    "grade": "R",
+    "pulledAt": "2026-12-05T13:44:14.381Z"
   },
   "pulls": [
+    {
+      "id": 587,
+      "name": "emolga",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/587.png",
+      "types": [
+        "electric",
+        "flying"
+      ],
+      "totalStats": 428,
+      "grade": "R",
+      "pulledAt": "2026-12-05T13:44:14.381Z"
+    },
     {
       "id": 667,
       "name": "litleo",
@@ -119,18 +131,6 @@
       "totalStats": 525,
       "grade": "SR",
       "pulledAt": "2026-11-30T09:48:24.368Z"
-    },
-    {
-      "id": 1000,
-      "name": "gholdengo",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1000.png",
-      "types": [
-        "steel",
-        "ghost"
-      ],
-      "totalStats": 550,
-      "grade": "SR",
-      "pulledAt": "2026-11-30T01:05:56.819Z"
     }
   ],
   "pokemon": {
@@ -3051,10 +3051,10 @@
       "totalStats": 428,
       "grade": "R",
       "pulledAt": "2026-10-12T23:15:45.671Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-12T23:15:45.671Z",
-      "lastPulledAt": "2026-10-12T23:15:45.671Z"
+      "lastPulledAt": "2026-12-05T13:44:14.381Z"
     },
     "588": {
       "id": 588,

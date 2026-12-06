@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 381,
-  "updatedAt": "2026-12-06T02:42:50.174Z",
+  "totalPulls": 382,
+  "updatedAt": "2026-12-06T10:56:49.619Z",
   "lastPull": {
-    "id": 27,
-    "name": "sandshrew",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/27.png",
+    "id": 372,
+    "name": "shelgon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/372.png",
     "types": [
-      "ground"
+      "dragon"
     ],
-    "totalStats": 300,
-    "grade": "N",
-    "pulledAt": "2026-12-06T02:42:50.174Z"
+    "totalStats": 420,
+    "grade": "R",
+    "pulledAt": "2026-12-06T10:56:49.619Z"
   },
   "pulls": [
+    {
+      "id": 372,
+      "name": "shelgon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/372.png",
+      "types": [
+        "dragon"
+      ],
+      "totalStats": 420,
+      "grade": "R",
+      "pulledAt": "2026-12-06T10:56:49.619Z"
+    },
     {
       "id": 27,
       "name": "sandshrew",
@@ -118,18 +129,6 @@
       "totalStats": 525,
       "grade": "SR",
       "pulledAt": "2026-12-02T09:24:01.415Z"
-    },
-    {
-      "id": 787,
-      "name": "tapu-bulu",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/787.png",
-      "types": [
-        "grass",
-        "fairy"
-      ],
-      "totalStats": 570,
-      "grade": "SR",
-      "pulledAt": "2026-12-01T11:36:00.746Z"
     }
   ],
   "pokemon": {
@@ -1893,6 +1892,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-02T19:50:33.014Z",
       "lastPulledAt": "2026-11-02T19:50:33.014Z"
+    },
+    "372": {
+      "id": 372,
+      "name": "shelgon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/372.png",
+      "types": [
+        "dragon"
+      ],
+      "totalStats": 420,
+      "grade": "R",
+      "pulledAt": "2026-12-06T10:56:49.619Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-06T10:56:49.619Z",
+      "lastPulledAt": "2026-12-06T10:56:49.619Z"
     },
     "373": {
       "id": 373,

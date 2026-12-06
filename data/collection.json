@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 382,
-  "updatedAt": "2026-12-06T10:56:49.619Z",
+  "totalPulls": 383,
+  "updatedAt": "2026-12-06T19:05:16.902Z",
   "lastPull": {
-    "id": 372,
-    "name": "shelgon",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/372.png",
+    "id": 637,
+    "name": "volcarona",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/637.png",
     "types": [
-      "dragon"
+      "bug",
+      "fire"
     ],
-    "totalStats": 420,
-    "grade": "R",
-    "pulledAt": "2026-12-06T10:56:49.619Z"
+    "totalStats": 550,
+    "grade": "SR",
+    "pulledAt": "2026-12-06T19:05:16.902Z"
   },
   "pulls": [
+    {
+      "id": 637,
+      "name": "volcarona",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/637.png",
+      "types": [
+        "bug",
+        "fire"
+      ],
+      "totalStats": 550,
+      "grade": "SR",
+      "pulledAt": "2026-12-06T19:05:16.902Z"
+    },
     {
       "id": 372,
       "name": "shelgon",
@@ -117,18 +130,6 @@
       "totalStats": 448,
       "grade": "R",
       "pulledAt": "2026-12-03T11:54:26.481Z"
-    },
-    {
-      "id": 448,
-      "name": "lucario",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/448.png",
-      "types": [
-        "fighting",
-        "steel"
-      ],
-      "totalStats": 525,
-      "grade": "SR",
-      "pulledAt": "2026-12-02T09:24:01.415Z"
     }
   ],
   "pokemon": {
@@ -3423,10 +3424,10 @@
       "totalStats": 550,
       "grade": "SR",
       "pulledAt": "2026-10-11T18:01:29.113Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-11T18:01:29.113Z",
-      "lastPulledAt": "2026-10-11T18:01:29.113Z"
+      "lastPulledAt": "2026-12-06T19:05:16.902Z"
     },
     "644": {
       "id": 644,

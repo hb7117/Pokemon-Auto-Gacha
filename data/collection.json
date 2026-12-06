@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 380,
-  "updatedAt": "2026-12-05T21:33:39.883Z",
+  "totalPulls": 381,
+  "updatedAt": "2026-12-06T02:42:50.174Z",
   "lastPull": {
-    "id": 721,
-    "name": "volcanion",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/721.png",
+    "id": 27,
+    "name": "sandshrew",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/27.png",
     "types": [
-      "fire",
-      "water"
+      "ground"
     ],
-    "totalStats": 600,
-    "grade": "SSR",
-    "pulledAt": "2026-12-05T21:33:39.883Z"
+    "totalStats": 300,
+    "grade": "N",
+    "pulledAt": "2026-12-06T02:42:50.174Z"
   },
   "pulls": [
+    {
+      "id": 27,
+      "name": "sandshrew",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/27.png",
+      "types": [
+        "ground"
+      ],
+      "totalStats": 300,
+      "grade": "N",
+      "pulledAt": "2026-12-06T02:42:50.174Z"
+    },
     {
       "id": 721,
       "name": "volcanion",
@@ -120,18 +130,6 @@
       "totalStats": 570,
       "grade": "SR",
       "pulledAt": "2026-12-01T11:36:00.746Z"
-    },
-    {
-      "id": 872,
-      "name": "snom",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/872.png",
-      "types": [
-        "ice",
-        "bug"
-      ],
-      "totalStats": 185,
-      "grade": "N",
-      "pulledAt": "2026-11-30T22:57:24.101Z"
     }
   ],
   "pokemon": {
@@ -256,6 +254,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-05T03:08:10.995Z",
       "lastPulledAt": "2026-11-05T03:08:10.995Z"
+    },
+    "27": {
+      "id": 27,
+      "name": "sandshrew",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/27.png",
+      "types": [
+        "ground"
+      ],
+      "totalStats": 300,
+      "grade": "N",
+      "pulledAt": "2026-12-06T02:42:50.174Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-06T02:42:50.174Z",
+      "lastPulledAt": "2026-12-06T02:42:50.174Z"
     },
     "28": {
       "id": 28,

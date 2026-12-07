@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 385,
-  "updatedAt": "2026-12-07T09:47:27.355Z",
+  "totalPulls": 386,
+  "updatedAt": "2026-12-07T23:23:28.981Z",
   "lastPull": {
-    "id": 691,
-    "name": "dragalge",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/691.png",
+    "id": 664,
+    "name": "scatterbug",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/664.png",
     "types": [
-      "poison",
-      "dragon"
+      "bug"
     ],
-    "totalStats": 494,
-    "grade": "R",
-    "pulledAt": "2026-12-07T09:47:27.355Z"
+    "totalStats": 200,
+    "grade": "N",
+    "pulledAt": "2026-12-07T23:23:28.981Z"
   },
   "pulls": [
+    {
+      "id": 664,
+      "name": "scatterbug",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/664.png",
+      "types": [
+        "bug"
+      ],
+      "totalStats": 200,
+      "grade": "N",
+      "pulledAt": "2026-12-07T23:23:28.981Z"
+    },
     {
       "id": 691,
       "name": "dragalge",
@@ -119,18 +129,6 @@
       "totalStats": 490,
       "grade": "R",
       "pulledAt": "2026-12-04T23:25:55.870Z"
-    },
-    {
-      "id": 781,
-      "name": "dhelmise",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/781.png",
-      "types": [
-        "ghost",
-        "grass"
-      ],
-      "totalStats": 517,
-      "grade": "SR",
-      "pulledAt": "2026-12-04T16:22:35.971Z"
     }
   ],
   "pokemon": {
@@ -3554,6 +3552,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-25T00:50:04.604Z",
       "lastPulledAt": "2026-09-25T00:50:04.604Z"
+    },
+    "664": {
+      "id": 664,
+      "name": "scatterbug",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/664.png",
+      "types": [
+        "bug"
+      ],
+      "totalStats": 200,
+      "grade": "N",
+      "pulledAt": "2026-12-07T23:23:28.981Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-07T23:23:28.981Z",
+      "lastPulledAt": "2026-12-07T23:23:28.981Z"
     },
     "666": {
       "id": 666,

@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 383,
-  "updatedAt": "2026-12-06T19:05:16.902Z",
+  "totalPulls": 384,
+  "updatedAt": "2026-12-07T01:08:54.394Z",
   "lastPull": {
-    "id": 637,
-    "name": "volcarona",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/637.png",
+    "id": 487,
+    "name": "giratina-altered",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/487.png",
     "types": [
-      "bug",
-      "fire"
+      "ghost",
+      "dragon"
     ],
-    "totalStats": 550,
-    "grade": "SR",
-    "pulledAt": "2026-12-06T19:05:16.902Z"
+    "totalStats": 680,
+    "grade": "SSR",
+    "pulledAt": "2026-12-07T01:08:54.394Z"
   },
   "pulls": [
+    {
+      "id": 487,
+      "name": "giratina-altered",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/487.png",
+      "types": [
+        "ghost",
+        "dragon"
+      ],
+      "totalStats": 680,
+      "grade": "SSR",
+      "pulledAt": "2026-12-07T01:08:54.394Z"
+    },
     {
       "id": 637,
       "name": "volcarona",
@@ -119,17 +131,6 @@
       "totalStats": 590,
       "grade": "SR",
       "pulledAt": "2026-12-04T07:30:42.519Z"
-    },
-    {
-      "id": 24,
-      "name": "arbok",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/24.png",
-      "types": [
-        "poison"
-      ],
-      "totalStats": 448,
-      "grade": "R",
-      "pulledAt": "2026-12-03T11:54:26.481Z"
     }
   ],
   "pokemon": {
@@ -2563,6 +2564,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-19T12:26:57.109Z",
       "lastPulledAt": "2026-09-19T12:26:57.109Z"
+    },
+    "487": {
+      "id": 487,
+      "name": "giratina-altered",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/487.png",
+      "types": [
+        "ghost",
+        "dragon"
+      ],
+      "totalStats": 680,
+      "grade": "SSR",
+      "pulledAt": "2026-12-07T01:08:54.394Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-07T01:08:54.394Z",
+      "lastPulledAt": "2026-12-07T01:08:54.394Z"
     },
     "490": {
       "id": 490,

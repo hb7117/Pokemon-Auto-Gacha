@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 384,
-  "updatedAt": "2026-12-07T01:08:54.394Z",
+  "totalPulls": 385,
+  "updatedAt": "2026-12-07T09:47:27.355Z",
   "lastPull": {
-    "id": 487,
-    "name": "giratina-altered",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/487.png",
+    "id": 691,
+    "name": "dragalge",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/691.png",
     "types": [
-      "ghost",
+      "poison",
       "dragon"
     ],
-    "totalStats": 680,
-    "grade": "SSR",
-    "pulledAt": "2026-12-07T01:08:54.394Z"
+    "totalStats": 494,
+    "grade": "R",
+    "pulledAt": "2026-12-07T09:47:27.355Z"
   },
   "pulls": [
+    {
+      "id": 691,
+      "name": "dragalge",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/691.png",
+      "types": [
+        "poison",
+        "dragon"
+      ],
+      "totalStats": 494,
+      "grade": "R",
+      "pulledAt": "2026-12-07T09:47:27.355Z"
+    },
     {
       "id": 487,
       "name": "giratina-altered",
@@ -119,18 +131,6 @@
       "totalStats": 517,
       "grade": "SR",
       "pulledAt": "2026-12-04T16:22:35.971Z"
-    },
-    {
-      "id": 1010,
-      "name": "iron-leaves",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1010.png",
-      "types": [
-        "grass",
-        "psychic"
-      ],
-      "totalStats": 590,
-      "grade": "SR",
-      "pulledAt": "2026-12-04T07:30:42.519Z"
     }
   ],
   "pokemon": {
@@ -3678,6 +3678,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-22T09:36:32.247Z",
       "lastPulledAt": "2026-10-22T09:36:32.247Z"
+    },
+    "691": {
+      "id": 691,
+      "name": "dragalge",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/691.png",
+      "types": [
+        "poison",
+        "dragon"
+      ],
+      "totalStats": 494,
+      "grade": "R",
+      "pulledAt": "2026-12-07T09:47:27.355Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-07T09:47:27.355Z",
+      "lastPulledAt": "2026-12-07T09:47:27.355Z"
     },
     "695": {
       "id": 695,

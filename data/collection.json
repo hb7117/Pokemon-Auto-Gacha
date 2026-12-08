@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 386,
-  "updatedAt": "2026-12-07T23:23:28.981Z",
+  "totalPulls": 387,
+  "updatedAt": "2026-12-08T08:25:56.216Z",
   "lastPull": {
-    "id": 664,
-    "name": "scatterbug",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/664.png",
+    "id": 805,
+    "name": "stakataka",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/805.png",
     "types": [
-      "bug"
+      "rock",
+      "steel"
     ],
-    "totalStats": 200,
-    "grade": "N",
-    "pulledAt": "2026-12-07T23:23:28.981Z"
+    "totalStats": 570,
+    "grade": "SR",
+    "pulledAt": "2026-12-08T08:25:56.216Z"
   },
   "pulls": [
+    {
+      "id": 805,
+      "name": "stakataka",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/805.png",
+      "types": [
+        "rock",
+        "steel"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-08T08:25:56.216Z"
+    },
     {
       "id": 664,
       "name": "scatterbug",
@@ -118,17 +131,6 @@
       "totalStats": 369,
       "grade": "N",
       "pulledAt": "2026-12-05T04:37:17.505Z"
-    },
-    {
-      "id": 626,
-      "name": "bouffalant",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/626.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 490,
-      "grade": "R",
-      "pulledAt": "2026-12-04T23:25:55.870Z"
     }
   ],
   "pokemon": {
@@ -4284,6 +4286,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-27T01:52:35.876Z",
       "lastPulledAt": "2026-09-27T01:52:35.876Z"
+    },
+    "805": {
+      "id": 805,
+      "name": "stakataka",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/805.png",
+      "types": [
+        "rock",
+        "steel"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-08T08:25:56.216Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-08T08:25:56.216Z",
+      "lastPulledAt": "2026-12-08T08:25:56.216Z"
     },
     "807": {
       "id": 807,

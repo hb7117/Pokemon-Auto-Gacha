@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 387,
-  "updatedAt": "2026-12-08T08:25:56.216Z",
+  "totalPulls": 388,
+  "updatedAt": "2026-12-08T20:43:20.707Z",
   "lastPull": {
-    "id": 805,
-    "name": "stakataka",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/805.png",
+    "id": 547,
+    "name": "whimsicott",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/547.png",
     "types": [
-      "rock",
-      "steel"
+      "grass",
+      "fairy"
     ],
-    "totalStats": 570,
-    "grade": "SR",
-    "pulledAt": "2026-12-08T08:25:56.216Z"
+    "totalStats": 480,
+    "grade": "R",
+    "pulledAt": "2026-12-08T20:43:20.707Z"
   },
   "pulls": [
+    {
+      "id": 547,
+      "name": "whimsicott",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/547.png",
+      "types": [
+        "grass",
+        "fairy"
+      ],
+      "totalStats": 480,
+      "grade": "R",
+      "pulledAt": "2026-12-08T20:43:20.707Z"
+    },
     {
       "id": 805,
       "name": "stakataka",
@@ -119,18 +131,6 @@
       "totalStats": 428,
       "grade": "R",
       "pulledAt": "2026-12-05T13:44:14.381Z"
-    },
-    {
-      "id": 667,
-      "name": "litleo",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/667.png",
-      "types": [
-        "fire",
-        "normal"
-      ],
-      "totalStats": 369,
-      "grade": "N",
-      "pulledAt": "2026-12-05T04:37:17.505Z"
     }
   ],
   "pokemon": {
@@ -2943,10 +2943,10 @@
       "totalStats": 480,
       "grade": "R",
       "pulledAt": "2026-10-01T02:25:56.476Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-01T02:25:56.476Z",
-      "lastPulledAt": "2026-10-01T02:25:56.476Z"
+      "lastPulledAt": "2026-12-08T20:43:20.707Z"
     },
     "554": {
       "id": 554,

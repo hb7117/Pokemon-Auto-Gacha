@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 389,
-  "updatedAt": "2026-12-09T05:08:35.188Z",
+  "totalPulls": 390,
+  "updatedAt": "2026-12-09T18:54:52.435Z",
   "lastPull": {
-    "id": 944,
-    "name": "shroodle",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/944.png",
+    "id": 432,
+    "name": "purugly",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/432.png",
     "types": [
-      "poison",
       "normal"
     ],
-    "totalStats": 290,
-    "grade": "N",
-    "pulledAt": "2026-12-09T05:08:35.188Z"
+    "totalStats": 452,
+    "grade": "R",
+    "pulledAt": "2026-12-09T18:54:52.435Z"
   },
   "pulls": [
+    {
+      "id": 432,
+      "name": "purugly",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/432.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 452,
+      "grade": "R",
+      "pulledAt": "2026-12-09T18:54:52.435Z"
+    },
     {
       "id": 944,
       "name": "shroodle",
@@ -119,18 +129,6 @@
       "totalStats": 300,
       "grade": "N",
       "pulledAt": "2026-12-06T02:42:50.174Z"
-    },
-    {
-      "id": 721,
-      "name": "volcanion",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/721.png",
-      "types": [
-        "fire",
-        "water"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-12-05T21:33:39.883Z"
     }
   ],
   "pokemon": {
@@ -2267,6 +2265,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-13T00:17:11.123Z",
       "lastPulledAt": "2026-11-13T00:17:11.123Z"
+    },
+    "432": {
+      "id": 432,
+      "name": "purugly",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/432.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 452,
+      "grade": "R",
+      "pulledAt": "2026-12-09T18:54:52.435Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-09T18:54:52.435Z",
+      "lastPulledAt": "2026-12-09T18:54:52.435Z"
     },
     "433": {
       "id": 433,

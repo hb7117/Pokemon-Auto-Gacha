@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 388,
-  "updatedAt": "2026-12-08T20:43:20.707Z",
+  "totalPulls": 389,
+  "updatedAt": "2026-12-09T05:08:35.188Z",
   "lastPull": {
-    "id": 547,
-    "name": "whimsicott",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/547.png",
+    "id": 944,
+    "name": "shroodle",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/944.png",
     "types": [
-      "grass",
-      "fairy"
+      "poison",
+      "normal"
     ],
-    "totalStats": 480,
-    "grade": "R",
-    "pulledAt": "2026-12-08T20:43:20.707Z"
+    "totalStats": 290,
+    "grade": "N",
+    "pulledAt": "2026-12-09T05:08:35.188Z"
   },
   "pulls": [
+    {
+      "id": 944,
+      "name": "shroodle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/944.png",
+      "types": [
+        "poison",
+        "normal"
+      ],
+      "totalStats": 290,
+      "grade": "N",
+      "pulledAt": "2026-12-09T05:08:35.188Z"
+    },
     {
       "id": 547,
       "name": "whimsicott",
@@ -119,18 +131,6 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-12-05T21:33:39.883Z"
-    },
-    {
-      "id": 587,
-      "name": "emolga",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/587.png",
-      "types": [
-        "electric",
-        "flying"
-      ],
-      "totalStats": 428,
-      "grade": "R",
-      "pulledAt": "2026-12-05T13:44:14.381Z"
     }
   ],
   "pokemon": {
@@ -4950,10 +4950,10 @@
       "totalStats": 290,
       "grade": "N",
       "pulledAt": "2026-09-22T12:07:01.846Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-22T12:07:01.846Z",
-      "lastPulledAt": "2026-09-22T12:07:01.846Z"
+      "lastPulledAt": "2026-12-09T05:08:35.188Z"
     },
     "948": {
       "id": 948,

@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 390,
-  "updatedAt": "2026-12-09T18:54:52.435Z",
+  "totalPulls": 391,
+  "updatedAt": "2026-12-10T08:03:48.501Z",
   "lastPull": {
-    "id": 432,
-    "name": "purugly",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/432.png",
+    "id": 393,
+    "name": "piplup",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/393.png",
     "types": [
-      "normal"
+      "water"
     ],
-    "totalStats": 452,
-    "grade": "R",
-    "pulledAt": "2026-12-09T18:54:52.435Z"
+    "totalStats": 314,
+    "grade": "N",
+    "pulledAt": "2026-12-10T08:03:48.501Z"
   },
   "pulls": [
+    {
+      "id": 393,
+      "name": "piplup",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/393.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 314,
+      "grade": "N",
+      "pulledAt": "2026-12-10T08:03:48.501Z"
+    },
     {
       "id": 432,
       "name": "purugly",
@@ -118,17 +129,6 @@
       "totalStats": 420,
       "grade": "R",
       "pulledAt": "2026-12-06T10:56:49.619Z"
-    },
-    {
-      "id": 27,
-      "name": "sandshrew",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/27.png",
-      "types": [
-        "ground"
-      ],
-      "totalStats": 300,
-      "grade": "N",
-      "pulledAt": "2026-12-06T02:42:50.174Z"
     }
   ],
   "pokemon": {
@@ -2000,6 +2000,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-15T20:24:54.633Z",
       "lastPulledAt": "2026-11-19T00:38:36.357Z"
+    },
+    "393": {
+      "id": 393,
+      "name": "piplup",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/393.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 314,
+      "grade": "N",
+      "pulledAt": "2026-12-10T08:03:48.501Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-10T08:03:48.501Z",
+      "lastPulledAt": "2026-12-10T08:03:48.501Z"
     },
     "394": {
       "id": 394,

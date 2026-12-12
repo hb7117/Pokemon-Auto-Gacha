@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 393,
-  "updatedAt": "2026-12-11T16:59:41.330Z",
+  "totalPulls": 394,
+  "updatedAt": "2026-12-12T08:40:34.926Z",
   "lastPull": {
-    "id": 961,
-    "name": "wugtrio",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/961.png",
+    "id": 700,
+    "name": "sylveon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/700.png",
     "types": [
-      "water"
+      "fairy"
     ],
-    "totalStats": 425,
-    "grade": "R",
-    "pulledAt": "2026-12-11T16:59:41.330Z"
+    "totalStats": 525,
+    "grade": "SR",
+    "pulledAt": "2026-12-12T08:40:34.926Z"
   },
   "pulls": [
+    {
+      "id": 700,
+      "name": "sylveon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/700.png",
+      "types": [
+        "fairy"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-12T08:40:34.926Z"
+    },
     {
       "id": 961,
       "name": "wugtrio",
@@ -117,18 +128,6 @@
       "totalStats": 494,
       "grade": "R",
       "pulledAt": "2026-12-07T09:47:27.355Z"
-    },
-    {
-      "id": 487,
-      "name": "giratina-altered",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/487.png",
-      "types": [
-        "ghost",
-        "dragon"
-      ],
-      "totalStats": 680,
-      "grade": "SSR",
-      "pulledAt": "2026-12-07T01:08:54.394Z"
     }
   ],
   "pokemon": {
@@ -3796,10 +3795,10 @@
       "totalStats": 525,
       "grade": "SR",
       "pulledAt": "2026-11-30T09:48:24.368Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-30T09:48:24.368Z",
-      "lastPulledAt": "2026-11-30T09:48:24.368Z"
+      "lastPulledAt": "2026-12-12T08:40:34.926Z"
     },
     "701": {
       "id": 701,

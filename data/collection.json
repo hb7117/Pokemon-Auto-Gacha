@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 395,
-  "updatedAt": "2026-12-13T00:37:02.033Z",
+  "totalPulls": 396,
+  "updatedAt": "2026-12-13T13:51:35.090Z",
   "lastPull": {
-    "id": 389,
-    "name": "torterra",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/389.png",
+    "id": 490,
+    "name": "manaphy",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/490.png",
     "types": [
-      "grass",
-      "ground"
+      "water"
     ],
-    "totalStats": 525,
-    "grade": "SR",
-    "pulledAt": "2026-12-13T00:37:02.033Z"
+    "totalStats": 600,
+    "grade": "SSR",
+    "pulledAt": "2026-12-13T13:51:35.090Z"
   },
   "pulls": [
+    {
+      "id": 490,
+      "name": "manaphy",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/490.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-12-13T13:51:35.090Z"
+    },
     {
       "id": 389,
       "name": "torterra",
@@ -118,17 +128,6 @@
       "totalStats": 570,
       "grade": "SR",
       "pulledAt": "2026-12-08T08:25:56.216Z"
-    },
-    {
-      "id": 664,
-      "name": "scatterbug",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/664.png",
-      "types": [
-        "bug"
-      ],
-      "totalStats": 200,
-      "grade": "N",
-      "pulledAt": "2026-12-07T23:23:28.981Z"
     }
   ],
   "pokemon": {
@@ -2635,10 +2634,10 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-10-18T04:45:51.118Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-18T04:45:51.118Z",
-      "lastPulledAt": "2026-10-18T04:45:51.118Z"
+      "lastPulledAt": "2026-12-13T13:51:35.090Z"
     },
     "494": {
       "id": 494,

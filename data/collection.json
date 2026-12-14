@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 396,
-  "updatedAt": "2026-12-13T13:51:35.090Z",
+  "totalPulls": 397,
+  "updatedAt": "2026-12-14T04:48:53.963Z",
   "lastPull": {
-    "id": 490,
-    "name": "manaphy",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/490.png",
+    "id": 373,
+    "name": "salamence",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/373.png",
     "types": [
-      "water"
+      "dragon",
+      "flying"
     ],
     "totalStats": 600,
     "grade": "SSR",
-    "pulledAt": "2026-12-13T13:51:35.090Z"
+    "pulledAt": "2026-12-14T04:48:53.963Z"
   },
   "pulls": [
+    {
+      "id": 373,
+      "name": "salamence",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/373.png",
+      "types": [
+        "dragon",
+        "flying"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-12-14T04:48:53.963Z"
+    },
     {
       "id": 490,
       "name": "manaphy",
@@ -116,18 +129,6 @@
       "totalStats": 480,
       "grade": "R",
       "pulledAt": "2026-12-08T20:43:20.707Z"
-    },
-    {
-      "id": 805,
-      "name": "stakataka",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/805.png",
-      "types": [
-        "rock",
-        "steel"
-      ],
-      "totalStats": 570,
-      "grade": "SR",
-      "pulledAt": "2026-12-08T08:25:56.216Z"
     }
   ],
   "pokemon": {
@@ -1934,10 +1935,10 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-11-25T13:37:50.722Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-25T13:37:50.722Z",
-      "lastPulledAt": "2026-11-25T13:37:50.722Z"
+      "lastPulledAt": "2026-12-14T04:48:53.963Z"
     },
     "381": {
       "id": 381,

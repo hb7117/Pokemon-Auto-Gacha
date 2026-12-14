@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 397,
-  "updatedAt": "2026-12-14T04:48:53.963Z",
+  "totalPulls": 398,
+  "updatedAt": "2026-12-14T21:44:24.880Z",
   "lastPull": {
-    "id": 373,
-    "name": "salamence",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/373.png",
+    "id": 512,
+    "name": "simisage",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/512.png",
     "types": [
-      "dragon",
-      "flying"
+      "grass"
     ],
-    "totalStats": 600,
-    "grade": "SSR",
-    "pulledAt": "2026-12-14T04:48:53.963Z"
+    "totalStats": 498,
+    "grade": "R",
+    "pulledAt": "2026-12-14T21:44:24.880Z"
   },
   "pulls": [
+    {
+      "id": 512,
+      "name": "simisage",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/512.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 498,
+      "grade": "R",
+      "pulledAt": "2026-12-14T21:44:24.880Z"
+    },
     {
       "id": 373,
       "name": "salamence",
@@ -117,18 +127,6 @@
       "totalStats": 290,
       "grade": "N",
       "pulledAt": "2026-12-09T05:08:35.188Z"
-    },
-    {
-      "id": 547,
-      "name": "whimsicott",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/547.png",
-      "types": [
-        "grass",
-        "fairy"
-      ],
-      "totalStats": 480,
-      "grade": "R",
-      "pulledAt": "2026-12-08T20:43:20.707Z"
     }
   ],
   "pokemon": {
@@ -2760,6 +2758,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-24T20:48:41.491Z",
       "lastPulledAt": "2026-11-24T20:48:41.491Z"
+    },
+    "512": {
+      "id": 512,
+      "name": "simisage",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/512.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 498,
+      "grade": "R",
+      "pulledAt": "2026-12-14T21:44:24.880Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-14T21:44:24.880Z",
+      "lastPulledAt": "2026-12-14T21:44:24.880Z"
     },
     "516": {
       "id": 516,

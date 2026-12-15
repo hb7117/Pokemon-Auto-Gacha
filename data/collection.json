@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 398,
-  "updatedAt": "2026-12-14T21:44:24.880Z",
+  "totalPulls": 399,
+  "updatedAt": "2026-12-15T15:47:10.869Z",
   "lastPull": {
-    "id": 512,
-    "name": "simisage",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/512.png",
+    "id": 963,
+    "name": "finizen",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/963.png",
     "types": [
-      "grass"
+      "water"
     ],
-    "totalStats": 498,
-    "grade": "R",
-    "pulledAt": "2026-12-14T21:44:24.880Z"
+    "totalStats": 315,
+    "grade": "N",
+    "pulledAt": "2026-12-15T15:47:10.869Z"
   },
   "pulls": [
+    {
+      "id": 963,
+      "name": "finizen",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/963.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 315,
+      "grade": "N",
+      "pulledAt": "2026-12-15T15:47:10.869Z"
+    },
     {
       "id": 512,
       "name": "simisage",
@@ -115,18 +126,6 @@
       "totalStats": 452,
       "grade": "R",
       "pulledAt": "2026-12-09T18:54:52.435Z"
-    },
-    {
-      "id": 944,
-      "name": "shroodle",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/944.png",
-      "types": [
-        "poison",
-        "normal"
-      ],
-      "totalStats": 290,
-      "grade": "N",
-      "pulledAt": "2026-12-09T05:08:35.188Z"
     }
   ],
   "pokemon": {
@@ -5121,6 +5120,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-11T16:59:41.330Z",
       "lastPulledAt": "2026-12-11T16:59:41.330Z"
+    },
+    "963": {
+      "id": 963,
+      "name": "finizen",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/963.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 315,
+      "grade": "N",
+      "pulledAt": "2026-12-15T15:47:10.869Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-15T15:47:10.869Z",
+      "lastPulledAt": "2026-12-15T15:47:10.869Z"
     },
     "964": {
       "id": 964,

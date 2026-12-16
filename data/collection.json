@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 399,
-  "updatedAt": "2026-12-15T15:47:10.869Z",
+  "totalPulls": 400,
+  "updatedAt": "2026-12-16T07:30:58.003Z",
   "lastPull": {
-    "id": 963,
-    "name": "finizen",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/963.png",
+    "id": 776,
+    "name": "turtonator",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/776.png",
     "types": [
-      "water"
+      "fire",
+      "dragon"
     ],
-    "totalStats": 315,
-    "grade": "N",
-    "pulledAt": "2026-12-15T15:47:10.869Z"
+    "totalStats": 485,
+    "grade": "R",
+    "pulledAt": "2026-12-16T07:30:58.003Z"
   },
   "pulls": [
+    {
+      "id": 776,
+      "name": "turtonator",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/776.png",
+      "types": [
+        "fire",
+        "dragon"
+      ],
+      "totalStats": 485,
+      "grade": "R",
+      "pulledAt": "2026-12-16T07:30:58.003Z"
+    },
     {
       "id": 963,
       "name": "finizen",
@@ -115,17 +128,6 @@
       "totalStats": 314,
       "grade": "N",
       "pulledAt": "2026-12-10T08:03:48.501Z"
-    },
-    {
-      "id": 432,
-      "name": "purugly",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/432.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 452,
-      "grade": "R",
-      "pulledAt": "2026-12-09T18:54:52.435Z"
     }
   ],
   "pokemon": {
@@ -4201,6 +4203,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-16T11:33:13.904Z",
       "lastPulledAt": "2026-10-16T11:33:13.904Z"
+    },
+    "776": {
+      "id": 776,
+      "name": "turtonator",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/776.png",
+      "types": [
+        "fire",
+        "dragon"
+      ],
+      "totalStats": 485,
+      "grade": "R",
+      "pulledAt": "2026-12-16T07:30:58.003Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-16T07:30:58.003Z",
+      "lastPulledAt": "2026-12-16T07:30:58.003Z"
     },
     "777": {
       "id": 777,

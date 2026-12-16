@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 400,
-  "updatedAt": "2026-12-16T07:30:58.003Z",
+  "totalPulls": 401,
+  "updatedAt": "2026-12-16T18:20:50.741Z",
   "lastPull": {
-    "id": 776,
-    "name": "turtonator",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/776.png",
+    "id": 350,
+    "name": "milotic",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/350.png",
     "types": [
-      "fire",
-      "dragon"
+      "water"
     ],
-    "totalStats": 485,
-    "grade": "R",
-    "pulledAt": "2026-12-16T07:30:58.003Z"
+    "totalStats": 540,
+    "grade": "SR",
+    "pulledAt": "2026-12-16T18:20:50.741Z"
   },
   "pulls": [
+    {
+      "id": 350,
+      "name": "milotic",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/350.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 540,
+      "grade": "SR",
+      "pulledAt": "2026-12-16T18:20:50.741Z"
+    },
     {
       "id": 776,
       "name": "turtonator",
@@ -117,17 +127,6 @@
       "totalStats": 510,
       "grade": "SR",
       "pulledAt": "2026-12-11T01:27:59.717Z"
-    },
-    {
-      "id": 393,
-      "name": "piplup",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/393.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 314,
-      "grade": "N",
-      "pulledAt": "2026-12-10T08:03:48.501Z"
     }
   ],
   "pokemon": {
@@ -1785,6 +1784,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-05T08:19:25.511Z",
       "lastPulledAt": "2026-10-26T23:43:20.004Z"
+    },
+    "350": {
+      "id": 350,
+      "name": "milotic",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/350.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 540,
+      "grade": "SR",
+      "pulledAt": "2026-12-16T18:20:50.741Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-16T18:20:50.741Z",
+      "lastPulledAt": "2026-12-16T18:20:50.741Z"
     },
     "355": {
       "id": 355,

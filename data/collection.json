@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 402,
-  "updatedAt": "2026-12-17T00:29:07.385Z",
+  "totalPulls": 403,
+  "updatedAt": "2026-12-17T06:27:04.649Z",
   "lastPull": {
-    "id": 297,
-    "name": "hariyama",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/297.png",
+    "id": 143,
+    "name": "snorlax",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png",
     "types": [
-      "fighting"
+      "normal"
     ],
-    "totalStats": 474,
-    "grade": "R",
-    "pulledAt": "2026-12-17T00:29:07.385Z"
+    "totalStats": 540,
+    "grade": "SR",
+    "pulledAt": "2026-12-17T06:27:04.649Z"
   },
   "pulls": [
+    {
+      "id": 143,
+      "name": "snorlax",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 540,
+      "grade": "SR",
+      "pulledAt": "2026-12-17T06:27:04.649Z"
+    },
     {
       "id": 297,
       "name": "hariyama",
@@ -115,17 +126,6 @@
       "totalStats": 525,
       "grade": "SR",
       "pulledAt": "2026-12-12T08:40:34.926Z"
-    },
-    {
-      "id": 961,
-      "name": "wugtrio",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/961.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 425,
-      "grade": "R",
-      "pulledAt": "2026-12-11T16:59:41.330Z"
     }
   ],
   "pokemon": {
@@ -787,10 +787,10 @@
       "totalStats": 540,
       "grade": "SR",
       "pulledAt": "2026-11-14T23:25:22.994Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-14T23:25:22.994Z",
-      "lastPulledAt": "2026-11-27T14:49:11.787Z"
+      "lastPulledAt": "2026-12-17T06:27:04.649Z"
     },
     "146": {
       "id": 146,

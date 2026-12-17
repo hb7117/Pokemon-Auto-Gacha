@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 401,
-  "updatedAt": "2026-12-16T18:20:50.741Z",
+  "totalPulls": 402,
+  "updatedAt": "2026-12-17T00:29:07.385Z",
   "lastPull": {
-    "id": 350,
-    "name": "milotic",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/350.png",
+    "id": 297,
+    "name": "hariyama",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/297.png",
     "types": [
-      "water"
+      "fighting"
     ],
-    "totalStats": 540,
-    "grade": "SR",
-    "pulledAt": "2026-12-16T18:20:50.741Z"
+    "totalStats": 474,
+    "grade": "R",
+    "pulledAt": "2026-12-17T00:29:07.385Z"
   },
   "pulls": [
+    {
+      "id": 297,
+      "name": "hariyama",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/297.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 474,
+      "grade": "R",
+      "pulledAt": "2026-12-17T00:29:07.385Z"
+    },
     {
       "id": 350,
       "name": "milotic",
@@ -115,18 +126,6 @@
       "totalStats": 425,
       "grade": "R",
       "pulledAt": "2026-12-11T16:59:41.330Z"
-    },
-    {
-      "id": 208,
-      "name": "steelix",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/208.png",
-      "types": [
-        "steel",
-        "ground"
-      ],
-      "totalStats": 510,
-      "grade": "SR",
-      "pulledAt": "2026-12-11T01:27:59.717Z"
     }
   ],
   "pokemon": {
@@ -1593,10 +1592,10 @@
       "totalStats": 474,
       "grade": "R",
       "pulledAt": "2026-11-21T16:58:49.463Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-21T16:58:49.463Z",
-      "lastPulledAt": "2026-11-21T16:58:49.463Z"
+      "lastPulledAt": "2026-12-17T00:29:07.385Z"
     },
     "300": {
       "id": 300,

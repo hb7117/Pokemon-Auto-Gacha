@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 409,
-  "updatedAt": "2026-12-18T14:02:40.765Z",
+  "totalPulls": 410,
+  "updatedAt": "2026-12-18T18:49:27.027Z",
   "lastPull": {
-    "id": 427,
-    "name": "buneary",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/427.png",
+    "id": 452,
+    "name": "drapion",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/452.png",
     "types": [
-      "normal"
+      "poison",
+      "dark"
     ],
-    "totalStats": 350,
-    "grade": "N",
-    "pulledAt": "2026-12-18T14:02:40.765Z"
+    "totalStats": 500,
+    "grade": "SR",
+    "pulledAt": "2026-12-18T18:49:27.027Z"
   },
   "pulls": [
+    {
+      "id": 452,
+      "name": "drapion",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/452.png",
+      "types": [
+        "poison",
+        "dark"
+      ],
+      "totalStats": 500,
+      "grade": "SR",
+      "pulledAt": "2026-12-18T18:49:27.027Z"
+    },
     {
       "id": 427,
       "name": "buneary",
@@ -114,18 +127,6 @@
       "totalStats": 540,
       "grade": "SR",
       "pulledAt": "2026-12-16T18:20:50.741Z"
-    },
-    {
-      "id": 776,
-      "name": "turtonator",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/776.png",
-      "types": [
-        "fire",
-        "dragon"
-      ],
-      "totalStats": 485,
-      "grade": "R",
-      "pulledAt": "2026-12-16T07:30:58.003Z"
     }
   ],
   "pokemon": {
@@ -2479,6 +2480,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-23T00:27:20.991Z",
       "lastPulledAt": "2026-10-23T00:27:20.991Z"
+    },
+    "452": {
+      "id": 452,
+      "name": "drapion",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/452.png",
+      "types": [
+        "poison",
+        "dark"
+      ],
+      "totalStats": 500,
+      "grade": "SR",
+      "pulledAt": "2026-12-18T18:49:27.027Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-18T18:49:27.027Z",
+      "lastPulledAt": "2026-12-18T18:49:27.027Z"
     },
     "459": {
       "id": 459,

@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 406,
-  "updatedAt": "2026-12-17T22:29:12.867Z",
+  "totalPulls": 407,
+  "updatedAt": "2026-12-18T01:40:55.347Z",
   "lastPull": {
-    "id": 150,
-    "name": "mewtwo",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/150.png",
+    "id": 499,
+    "name": "pignite",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/499.png",
     "types": [
-      "psychic"
+      "fire",
+      "fighting"
     ],
-    "totalStats": 680,
-    "grade": "SSR",
-    "pulledAt": "2026-12-17T22:29:12.867Z"
+    "totalStats": 418,
+    "grade": "R",
+    "pulledAt": "2026-12-18T01:40:55.347Z"
   },
   "pulls": [
+    {
+      "id": 499,
+      "name": "pignite",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/499.png",
+      "types": [
+        "fire",
+        "fighting"
+      ],
+      "totalStats": 418,
+      "grade": "R",
+      "pulledAt": "2026-12-18T01:40:55.347Z"
+    },
     {
       "id": 150,
       "name": "mewtwo",
@@ -114,18 +127,6 @@
       "totalStats": 498,
       "grade": "R",
       "pulledAt": "2026-12-14T21:44:24.880Z"
-    },
-    {
-      "id": 373,
-      "name": "salamence",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/373.png",
-      "types": [
-        "dragon",
-        "flying"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-12-14T04:48:53.963Z"
     }
   ],
   "pokemon": {
@@ -2728,6 +2729,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-14T14:56:29.730Z",
       "lastPulledAt": "2026-11-14T14:56:29.730Z"
+    },
+    "499": {
+      "id": 499,
+      "name": "pignite",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/499.png",
+      "types": [
+        "fire",
+        "fighting"
+      ],
+      "totalStats": 418,
+      "grade": "R",
+      "pulledAt": "2026-12-18T01:40:55.347Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-18T01:40:55.347Z",
+      "lastPulledAt": "2026-12-18T01:40:55.347Z"
     },
     "501": {
       "id": 501,

@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 408,
-  "updatedAt": "2026-12-18T07:17:51.178Z",
+  "totalPulls": 409,
+  "updatedAt": "2026-12-18T14:02:40.765Z",
   "lastPull": {
-    "id": 700,
-    "name": "sylveon",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/700.png",
+    "id": 427,
+    "name": "buneary",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/427.png",
     "types": [
-      "fairy"
+      "normal"
     ],
-    "totalStats": 525,
-    "grade": "SR",
-    "pulledAt": "2026-12-18T07:17:51.178Z"
+    "totalStats": 350,
+    "grade": "N",
+    "pulledAt": "2026-12-18T14:02:40.765Z"
   },
   "pulls": [
+    {
+      "id": 427,
+      "name": "buneary",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/427.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 350,
+      "grade": "N",
+      "pulledAt": "2026-12-18T14:02:40.765Z"
+    },
     {
       "id": 700,
       "name": "sylveon",
@@ -115,17 +126,6 @@
       "totalStats": 485,
       "grade": "R",
       "pulledAt": "2026-12-16T07:30:58.003Z"
-    },
-    {
-      "id": 963,
-      "name": "finizen",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/963.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 315,
-      "grade": "N",
-      "pulledAt": "2026-12-15T15:47:10.869Z"
     }
   ],
   "pokemon": {
@@ -2304,10 +2304,10 @@
       "totalStats": 350,
       "grade": "N",
       "pulledAt": "2026-11-28T13:41:33.114Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-28T13:41:33.114Z",
-      "lastPulledAt": "2026-11-28T13:41:33.114Z"
+      "lastPulledAt": "2026-12-18T14:02:40.765Z"
     },
     "430": {
       "id": 430,

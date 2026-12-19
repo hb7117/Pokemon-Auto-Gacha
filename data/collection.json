@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 412,
-  "updatedAt": "2026-12-19T01:34:39.341Z",
+  "totalPulls": 413,
+  "updatedAt": "2026-12-19T06:55:43.302Z",
   "lastPull": {
-    "id": 591,
-    "name": "amoonguss",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/591.png",
+    "id": 923,
+    "name": "pawmot",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/923.png",
     "types": [
-      "grass",
-      "poison"
+      "electric",
+      "fighting"
     ],
-    "totalStats": 464,
+    "totalStats": 490,
     "grade": "R",
-    "pulledAt": "2026-12-19T01:34:39.341Z"
+    "pulledAt": "2026-12-19T06:55:43.302Z"
   },
   "pulls": [
+    {
+      "id": 923,
+      "name": "pawmot",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/923.png",
+      "types": [
+        "electric",
+        "fighting"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2026-12-19T06:55:43.302Z"
+    },
     {
       "id": 591,
       "name": "amoonguss",
@@ -117,17 +129,6 @@
       "totalStats": 281,
       "grade": "N",
       "pulledAt": "2026-12-17T13:38:55.993Z"
-    },
-    {
-      "id": 143,
-      "name": "snorlax",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 540,
-      "grade": "SR",
-      "pulledAt": "2026-12-17T06:27:04.649Z"
     }
   ],
   "pokemon": {
@@ -4992,10 +4993,10 @@
       "totalStats": 490,
       "grade": "R",
       "pulledAt": "2026-10-30T23:52:38.203Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-30T23:52:38.203Z",
-      "lastPulledAt": "2026-11-10T15:33:37.461Z"
+      "lastPulledAt": "2026-12-19T06:55:43.302Z"
     },
     "931": {
       "id": 931,

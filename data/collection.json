@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 415,
-  "updatedAt": "2026-12-19T17:28:25.923Z",
+  "totalPulls": 416,
+  "updatedAt": "2026-12-19T20:26:48.381Z",
   "lastPull": {
-    "id": 924,
-    "name": "tandemaus",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/924.png",
+    "id": 896,
+    "name": "glastrier",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/896.png",
     "types": [
-      "normal"
+      "ice"
     ],
-    "totalStats": 305,
-    "grade": "N",
-    "pulledAt": "2026-12-19T17:28:25.923Z"
+    "totalStats": 580,
+    "grade": "SR",
+    "pulledAt": "2026-12-19T20:26:48.381Z"
   },
   "pulls": [
+    {
+      "id": 896,
+      "name": "glastrier",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/896.png",
+      "types": [
+        "ice"
+      ],
+      "totalStats": 580,
+      "grade": "SR",
+      "pulledAt": "2026-12-19T20:26:48.381Z"
+    },
     {
       "id": 924,
       "name": "tandemaus",
@@ -117,17 +128,6 @@
       "totalStats": 418,
       "grade": "R",
       "pulledAt": "2026-12-18T01:40:55.347Z"
-    },
-    {
-      "id": 150,
-      "name": "mewtwo",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/150.png",
-      "types": [
-        "psychic"
-      ],
-      "totalStats": 680,
-      "grade": "SSR",
-      "pulledAt": "2026-12-17T22:29:12.867Z"
     }
   ],
   "pokemon": {
@@ -4915,10 +4915,10 @@
       "totalStats": 580,
       "grade": "SR",
       "pulledAt": "2026-10-09T21:38:23.876Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-09T21:38:23.876Z",
-      "lastPulledAt": "2026-10-09T21:38:23.876Z"
+      "lastPulledAt": "2026-12-19T20:26:48.381Z"
     },
     "904": {
       "id": 904,

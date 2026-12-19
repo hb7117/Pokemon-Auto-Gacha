@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 416,
-  "updatedAt": "2026-12-19T20:26:48.381Z",
+  "totalPulls": 417,
+  "updatedAt": "2026-12-19T23:18:07.196Z",
   "lastPull": {
-    "id": 896,
-    "name": "glastrier",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/896.png",
+    "id": 806,
+    "name": "blacephalon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/806.png",
     "types": [
-      "ice"
+      "fire",
+      "ghost"
     ],
-    "totalStats": 580,
+    "totalStats": 570,
     "grade": "SR",
-    "pulledAt": "2026-12-19T20:26:48.381Z"
+    "pulledAt": "2026-12-19T23:18:07.196Z"
   },
   "pulls": [
+    {
+      "id": 806,
+      "name": "blacephalon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/806.png",
+      "types": [
+        "fire",
+        "ghost"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-19T23:18:07.196Z"
+    },
     {
       "id": 896,
       "name": "glastrier",
@@ -116,18 +129,6 @@
       "totalStats": 525,
       "grade": "SR",
       "pulledAt": "2026-12-18T07:17:51.178Z"
-    },
-    {
-      "id": 499,
-      "name": "pignite",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/499.png",
-      "types": [
-        "fire",
-        "fighting"
-      ],
-      "totalStats": 418,
-      "grade": "R",
-      "pulledAt": "2026-12-18T01:40:55.347Z"
     }
   ],
   "pokemon": {
@@ -4470,6 +4471,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-08T08:25:56.216Z",
       "lastPulledAt": "2026-12-08T08:25:56.216Z"
+    },
+    "806": {
+      "id": 806,
+      "name": "blacephalon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/806.png",
+      "types": [
+        "fire",
+        "ghost"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-19T23:18:07.196Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-19T23:18:07.196Z",
+      "lastPulledAt": "2026-12-19T23:18:07.196Z"
     },
     "807": {
       "id": 807,

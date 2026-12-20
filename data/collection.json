@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 420,
-  "updatedAt": "2026-12-20T14:03:35.822Z",
+  "totalPulls": 421,
+  "updatedAt": "2026-12-20T18:16:28.058Z",
   "lastPull": {
-    "id": 462,
-    "name": "magnezone",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/462.png",
+    "id": 199,
+    "name": "slowking",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/199.png",
     "types": [
-      "electric",
-      "steel"
+      "water",
+      "psychic"
     ],
-    "totalStats": 535,
-    "grade": "SR",
-    "pulledAt": "2026-12-20T14:03:35.822Z"
+    "totalStats": 490,
+    "grade": "R",
+    "pulledAt": "2026-12-20T18:16:28.058Z"
   },
   "pulls": [
+    {
+      "id": 199,
+      "name": "slowking",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/199.png",
+      "types": [
+        "water",
+        "psychic"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2026-12-20T18:16:28.058Z"
+    },
     {
       "id": 462,
       "name": "magnezone",
@@ -118,17 +130,6 @@
       "totalStats": 464,
       "grade": "R",
       "pulledAt": "2026-12-19T01:34:39.341Z"
-    },
-    {
-      "id": 569,
-      "name": "garbodor",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/569.png",
-      "types": [
-        "poison"
-      ],
-      "totalStats": 474,
-      "grade": "R",
-      "pulledAt": "2026-12-18T22:29:53.215Z"
     }
   ],
   "pokemon": {
@@ -1147,10 +1148,10 @@
       "totalStats": 490,
       "grade": "R",
       "pulledAt": "2026-10-24T00:55:15.127Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-24T00:55:15.127Z",
-      "lastPulledAt": "2026-10-24T00:55:15.127Z"
+      "lastPulledAt": "2026-12-20T18:16:28.058Z"
     },
     "207": {
       "id": 207,

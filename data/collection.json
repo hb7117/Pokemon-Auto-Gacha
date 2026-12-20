@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 417,
-  "updatedAt": "2026-12-19T23:18:07.196Z",
+  "totalPulls": 418,
+  "updatedAt": "2026-12-20T01:59:53.602Z",
   "lastPull": {
-    "id": 806,
-    "name": "blacephalon",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/806.png",
+    "id": 683,
+    "name": "aromatisse",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/683.png",
     "types": [
-      "fire",
-      "ghost"
+      "fairy"
     ],
-    "totalStats": 570,
-    "grade": "SR",
-    "pulledAt": "2026-12-19T23:18:07.196Z"
+    "totalStats": 462,
+    "grade": "R",
+    "pulledAt": "2026-12-20T01:59:53.602Z"
   },
   "pulls": [
+    {
+      "id": 683,
+      "name": "aromatisse",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/683.png",
+      "types": [
+        "fairy"
+      ],
+      "totalStats": 462,
+      "grade": "R",
+      "pulledAt": "2026-12-20T01:59:53.602Z"
+    },
     {
       "id": 806,
       "name": "blacephalon",
@@ -118,17 +128,6 @@
       "totalStats": 350,
       "grade": "N",
       "pulledAt": "2026-12-18T14:02:40.765Z"
-    },
-    {
-      "id": 700,
-      "name": "sylveon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/700.png",
-      "types": [
-        "fairy"
-      ],
-      "totalStats": 525,
-      "grade": "SR",
-      "pulledAt": "2026-12-18T07:17:51.178Z"
     }
   ],
   "pokemon": {
@@ -3830,6 +3829,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-08T09:33:28.634Z",
       "lastPulledAt": "2026-11-08T09:33:28.634Z"
+    },
+    "683": {
+      "id": 683,
+      "name": "aromatisse",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/683.png",
+      "types": [
+        "fairy"
+      ],
+      "totalStats": 462,
+      "grade": "R",
+      "pulledAt": "2026-12-20T01:59:53.602Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-20T01:59:53.602Z",
+      "lastPulledAt": "2026-12-20T01:59:53.602Z"
     },
     "688": {
       "id": 688,

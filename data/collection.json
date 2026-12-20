@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 421,
-  "updatedAt": "2026-12-20T18:16:28.058Z",
+  "totalPulls": 422,
+  "updatedAt": "2026-12-20T21:45:28.963Z",
   "lastPull": {
-    "id": 199,
-    "name": "slowking",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/199.png",
+    "id": 498,
+    "name": "tepig",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/498.png",
     "types": [
-      "water",
-      "psychic"
+      "fire"
     ],
-    "totalStats": 490,
-    "grade": "R",
-    "pulledAt": "2026-12-20T18:16:28.058Z"
+    "totalStats": 308,
+    "grade": "N",
+    "pulledAt": "2026-12-20T21:45:28.963Z"
   },
   "pulls": [
+    {
+      "id": 498,
+      "name": "tepig",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/498.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 308,
+      "grade": "N",
+      "pulledAt": "2026-12-20T21:45:28.963Z"
+    },
     {
       "id": 199,
       "name": "slowking",
@@ -118,18 +128,6 @@
       "totalStats": 490,
       "grade": "R",
       "pulledAt": "2026-12-19T06:55:43.302Z"
-    },
-    {
-      "id": 591,
-      "name": "amoonguss",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/591.png",
-      "types": [
-        "grass",
-        "poison"
-      ],
-      "totalStats": 464,
-      "grade": "R",
-      "pulledAt": "2026-12-19T01:34:39.341Z"
     }
   ],
   "pokemon": {
@@ -2775,10 +2773,10 @@
       "totalStats": 308,
       "grade": "N",
       "pulledAt": "2026-11-14T14:56:29.730Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-14T14:56:29.730Z",
-      "lastPulledAt": "2026-11-14T14:56:29.730Z"
+      "lastPulledAt": "2026-12-20T21:45:28.963Z"
     },
     "499": {
       "id": 499,

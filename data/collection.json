@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 419,
-  "updatedAt": "2026-12-20T07:53:43.881Z",
+  "totalPulls": 420,
+  "updatedAt": "2026-12-20T14:03:35.822Z",
   "lastPull": {
-    "id": 161,
-    "name": "sentret",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/161.png",
+    "id": 462,
+    "name": "magnezone",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/462.png",
     "types": [
-      "normal"
+      "electric",
+      "steel"
     ],
-    "totalStats": 215,
-    "grade": "N",
-    "pulledAt": "2026-12-20T07:53:43.881Z"
+    "totalStats": 535,
+    "grade": "SR",
+    "pulledAt": "2026-12-20T14:03:35.822Z"
   },
   "pulls": [
+    {
+      "id": 462,
+      "name": "magnezone",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/462.png",
+      "types": [
+        "electric",
+        "steel"
+      ],
+      "totalStats": 535,
+      "grade": "SR",
+      "pulledAt": "2026-12-20T14:03:35.822Z"
+    },
     {
       "id": 161,
       "name": "sentret",
@@ -116,18 +129,6 @@
       "totalStats": 474,
       "grade": "R",
       "pulledAt": "2026-12-18T22:29:53.215Z"
-    },
-    {
-      "id": 452,
-      "name": "drapion",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/452.png",
-      "types": [
-        "poison",
-        "dark"
-      ],
-      "totalStats": 500,
-      "grade": "SR",
-      "pulledAt": "2026-12-18T18:49:27.027Z"
     }
   ],
   "pokemon": {
@@ -2544,6 +2545,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-07T16:05:34.588Z",
       "lastPulledAt": "2026-11-07T16:05:34.588Z"
+    },
+    "462": {
+      "id": 462,
+      "name": "magnezone",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/462.png",
+      "types": [
+        "electric",
+        "steel"
+      ],
+      "totalStats": 535,
+      "grade": "SR",
+      "pulledAt": "2026-12-20T14:03:35.822Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-20T14:03:35.822Z",
+      "lastPulledAt": "2026-12-20T14:03:35.822Z"
     },
     "464": {
       "id": 464,

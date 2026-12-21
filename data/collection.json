@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 423,
-  "updatedAt": "2026-12-21T00:46:09.474Z",
+  "totalPulls": 424,
+  "updatedAt": "2026-12-21T06:27:55.311Z",
   "lastPull": {
-    "id": 760,
-    "name": "bewear",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/760.png",
+    "id": 592,
+    "name": "frillish-male",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/592.png",
     "types": [
-      "normal",
-      "fighting"
+      "water",
+      "ghost"
     ],
-    "totalStats": 500,
-    "grade": "SR",
-    "pulledAt": "2026-12-21T00:46:09.474Z"
+    "totalStats": 335,
+    "grade": "N",
+    "pulledAt": "2026-12-21T06:27:55.311Z"
   },
   "pulls": [
+    {
+      "id": 592,
+      "name": "frillish-male",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/592.png",
+      "types": [
+        "water",
+        "ghost"
+      ],
+      "totalStats": 335,
+      "grade": "N",
+      "pulledAt": "2026-12-21T06:27:55.311Z"
+    },
     {
       "id": 760,
       "name": "bewear",
@@ -117,18 +129,6 @@
       "totalStats": 305,
       "grade": "N",
       "pulledAt": "2026-12-19T17:28:25.923Z"
-    },
-    {
-      "id": 642,
-      "name": "thundurus-incarnate",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/642.png",
-      "types": [
-        "electric",
-        "flying"
-      ],
-      "totalStats": 580,
-      "grade": "SR",
-      "pulledAt": "2026-12-19T12:56:38.564Z"
     }
   ],
   "pokemon": {
@@ -3328,10 +3328,10 @@
       "totalStats": 335,
       "grade": "N",
       "pulledAt": "2026-10-15T17:19:29.528Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-15T17:19:29.528Z",
-      "lastPulledAt": "2026-10-15T17:19:29.528Z"
+      "lastPulledAt": "2026-12-21T06:27:55.311Z"
     },
     "595": {
       "id": 595,

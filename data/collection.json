@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 425,
-  "updatedAt": "2026-12-21T15:59:05.489Z",
+  "totalPulls": 426,
+  "updatedAt": "2026-12-21T22:55:10.213Z",
   "lastPull": {
-    "id": 487,
-    "name": "giratina-altered",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/487.png",
+    "id": 763,
+    "name": "tsareena",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/763.png",
     "types": [
-      "ghost",
-      "dragon"
+      "grass"
     ],
-    "totalStats": 680,
-    "grade": "SSR",
-    "pulledAt": "2026-12-21T15:59:05.489Z"
+    "totalStats": 510,
+    "grade": "SR",
+    "pulledAt": "2026-12-21T22:55:10.213Z"
   },
   "pulls": [
+    {
+      "id": 763,
+      "name": "tsareena",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/763.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 510,
+      "grade": "SR",
+      "pulledAt": "2026-12-21T22:55:10.213Z"
+    },
     {
       "id": 487,
       "name": "giratina-altered",
@@ -119,17 +129,6 @@
       "totalStats": 570,
       "grade": "SR",
       "pulledAt": "2026-12-19T23:18:07.196Z"
-    },
-    {
-      "id": 896,
-      "name": "glastrier",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/896.png",
-      "types": [
-        "ice"
-      ],
-      "totalStats": 580,
-      "grade": "SR",
-      "pulledAt": "2026-12-19T20:26:48.381Z"
     }
   ],
   "pokemon": {
@@ -4253,6 +4252,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-21T00:46:09.474Z",
       "lastPulledAt": "2026-12-21T00:46:09.474Z"
+    },
+    "763": {
+      "id": 763,
+      "name": "tsareena",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/763.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 510,
+      "grade": "SR",
+      "pulledAt": "2026-12-21T22:55:10.213Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-21T22:55:10.213Z",
+      "lastPulledAt": "2026-12-21T22:55:10.213Z"
     },
     "764": {
       "id": 764,

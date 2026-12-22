@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 428,
-  "updatedAt": "2026-12-22T10:51:03.133Z",
+  "totalPulls": 429,
+  "updatedAt": "2026-12-22T17:50:15.259Z",
   "lastPull": {
-    "id": 728,
-    "name": "popplio",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/728.png",
+    "id": 143,
+    "name": "snorlax",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png",
     "types": [
-      "water"
+      "normal"
     ],
-    "totalStats": 320,
-    "grade": "N",
-    "pulledAt": "2026-12-22T10:51:03.133Z"
+    "totalStats": 540,
+    "grade": "SR",
+    "pulledAt": "2026-12-22T17:50:15.259Z"
   },
   "pulls": [
+    {
+      "id": 143,
+      "name": "snorlax",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 540,
+      "grade": "SR",
+      "pulledAt": "2026-12-22T17:50:15.259Z"
+    },
     {
       "id": 728,
       "name": "popplio",
@@ -117,17 +128,6 @@
       "totalStats": 535,
       "grade": "SR",
       "pulledAt": "2026-12-20T14:03:35.822Z"
-    },
-    {
-      "id": 161,
-      "name": "sentret",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/161.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 215,
-      "grade": "N",
-      "pulledAt": "2026-12-20T07:53:43.881Z"
     }
   ],
   "pokemon": {
@@ -805,10 +805,10 @@
       "totalStats": 540,
       "grade": "SR",
       "pulledAt": "2026-11-14T23:25:22.994Z",
-      "count": 3,
-      "fusionLevel": 0,
+      "count": 4,
+      "fusionLevel": 1,
       "firstPulledAt": "2026-11-14T23:25:22.994Z",
-      "lastPulledAt": "2026-12-17T06:27:04.649Z"
+      "lastPulledAt": "2026-12-22T17:50:15.259Z"
     },
     "146": {
       "id": 146,

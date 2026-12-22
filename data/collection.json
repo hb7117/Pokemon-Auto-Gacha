@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 429,
-  "updatedAt": "2026-12-22T17:50:15.259Z",
+  "totalPulls": 430,
+  "updatedAt": "2026-12-22T22:44:07.544Z",
   "lastPull": {
-    "id": 143,
-    "name": "snorlax",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png",
+    "id": 617,
+    "name": "accelgor",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/617.png",
     "types": [
-      "normal"
+      "bug"
     ],
-    "totalStats": 540,
-    "grade": "SR",
-    "pulledAt": "2026-12-22T17:50:15.259Z"
+    "totalStats": 495,
+    "grade": "R",
+    "pulledAt": "2026-12-22T22:44:07.544Z"
   },
   "pulls": [
+    {
+      "id": 617,
+      "name": "accelgor",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/617.png",
+      "types": [
+        "bug"
+      ],
+      "totalStats": 495,
+      "grade": "R",
+      "pulledAt": "2026-12-22T22:44:07.544Z"
+    },
     {
       "id": 143,
       "name": "snorlax",
@@ -116,18 +127,6 @@
       "totalStats": 490,
       "grade": "R",
       "pulledAt": "2026-12-20T18:16:28.058Z"
-    },
-    {
-      "id": 462,
-      "name": "magnezone",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/462.png",
-      "types": [
-        "electric",
-        "steel"
-      ],
-      "totalStats": 535,
-      "grade": "SR",
-      "pulledAt": "2026-12-20T14:03:35.822Z"
     }
   ],
   "pokemon": {
@@ -3469,6 +3468,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-18T16:35:05.497Z",
       "lastPulledAt": "2026-10-18T16:35:05.497Z"
+    },
+    "617": {
+      "id": 617,
+      "name": "accelgor",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/617.png",
+      "types": [
+        "bug"
+      ],
+      "totalStats": 495,
+      "grade": "R",
+      "pulledAt": "2026-12-22T22:44:07.544Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-22T22:44:07.544Z",
+      "lastPulledAt": "2026-12-22T22:44:07.544Z"
     },
     "618": {
       "id": 618,

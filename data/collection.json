@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 430,
-  "updatedAt": "2026-12-22T22:44:07.544Z",
+  "totalPulls": 431,
+  "updatedAt": "2026-12-23T02:57:39.563Z",
   "lastPull": {
-    "id": 617,
-    "name": "accelgor",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/617.png",
+    "id": 81,
+    "name": "magnemite",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/81.png",
     "types": [
-      "bug"
+      "electric",
+      "steel"
     ],
-    "totalStats": 495,
-    "grade": "R",
-    "pulledAt": "2026-12-22T22:44:07.544Z"
+    "totalStats": 325,
+    "grade": "N",
+    "pulledAt": "2026-12-23T02:57:39.563Z"
   },
   "pulls": [
+    {
+      "id": 81,
+      "name": "magnemite",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/81.png",
+      "types": [
+        "electric",
+        "steel"
+      ],
+      "totalStats": 325,
+      "grade": "N",
+      "pulledAt": "2026-12-23T02:57:39.563Z"
+    },
     {
       "id": 617,
       "name": "accelgor",
@@ -115,18 +128,6 @@
       "totalStats": 308,
       "grade": "N",
       "pulledAt": "2026-12-20T21:45:28.963Z"
-    },
-    {
-      "id": 199,
-      "name": "slowking",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/199.png",
-      "types": [
-        "water",
-        "psychic"
-      ],
-      "totalStats": 490,
-      "grade": "R",
-      "pulledAt": "2026-12-20T18:16:28.058Z"
     }
   ],
   "pokemon": {
@@ -498,6 +499,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-18T21:14:56.805Z",
       "lastPulledAt": "2026-10-23T19:19:23.504Z"
+    },
+    "81": {
+      "id": 81,
+      "name": "magnemite",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/81.png",
+      "types": [
+        "electric",
+        "steel"
+      ],
+      "totalStats": 325,
+      "grade": "N",
+      "pulledAt": "2026-12-23T02:57:39.563Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-23T02:57:39.563Z",
+      "lastPulledAt": "2026-12-23T02:57:39.563Z"
     },
     "84": {
       "id": 84,

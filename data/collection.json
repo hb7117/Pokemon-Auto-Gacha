@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 435,
-  "updatedAt": "2026-12-24T01:59:40.301Z",
+  "totalPulls": 436,
+  "updatedAt": "2026-12-24T08:39:56.343Z",
   "lastPull": {
-    "id": 877,
-    "name": "morpeko-full-belly",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/877.png",
+    "id": 176,
+    "name": "togetic",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/176.png",
     "types": [
-      "electric",
-      "dark"
+      "fairy",
+      "flying"
     ],
-    "totalStats": 436,
+    "totalStats": 405,
     "grade": "R",
-    "pulledAt": "2026-12-24T01:59:40.301Z"
+    "pulledAt": "2026-12-24T08:39:56.343Z"
   },
   "pulls": [
+    {
+      "id": 176,
+      "name": "togetic",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/176.png",
+      "types": [
+        "fairy",
+        "flying"
+      ],
+      "totalStats": 405,
+      "grade": "R",
+      "pulledAt": "2026-12-24T08:39:56.343Z"
+    },
     {
       "id": 877,
       "name": "morpeko-full-belly",
@@ -118,17 +130,6 @@
       "totalStats": 270,
       "grade": "N",
       "pulledAt": "2026-12-22T03:40:39.133Z"
-    },
-    {
-      "id": 763,
-      "name": "tsareena",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/763.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 510,
-      "grade": "SR",
-      "pulledAt": "2026-12-21T22:55:10.213Z"
     }
   ],
   "pokemon": {
@@ -1038,10 +1039,10 @@
       "totalStats": 405,
       "grade": "R",
       "pulledAt": "2026-10-10T07:14:16.412Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-10T07:14:16.412Z",
-      "lastPulledAt": "2026-10-10T07:14:16.412Z"
+      "lastPulledAt": "2026-12-24T08:39:56.343Z"
     },
     "177": {
       "id": 177,

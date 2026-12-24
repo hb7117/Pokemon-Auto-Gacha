@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 434,
-  "updatedAt": "2026-12-23T21:49:26.484Z",
+  "totalPulls": 435,
+  "updatedAt": "2026-12-24T01:59:40.301Z",
   "lastPull": {
-    "id": 183,
-    "name": "marill",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/183.png",
+    "id": 877,
+    "name": "morpeko-full-belly",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/877.png",
     "types": [
-      "water",
-      "fairy"
+      "electric",
+      "dark"
     ],
-    "totalStats": 250,
-    "grade": "N",
-    "pulledAt": "2026-12-23T21:49:26.484Z"
+    "totalStats": 436,
+    "grade": "R",
+    "pulledAt": "2026-12-24T01:59:40.301Z"
   },
   "pulls": [
+    {
+      "id": 877,
+      "name": "morpeko-full-belly",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/877.png",
+      "types": [
+        "electric",
+        "dark"
+      ],
+      "totalStats": 436,
+      "grade": "R",
+      "pulledAt": "2026-12-24T01:59:40.301Z"
+    },
     {
       "id": 183,
       "name": "marill",
@@ -117,18 +129,6 @@
       "totalStats": 510,
       "grade": "SR",
       "pulledAt": "2026-12-21T22:55:10.213Z"
-    },
-    {
-      "id": 487,
-      "name": "giratina-altered",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/487.png",
-      "types": [
-        "ghost",
-        "dragon"
-      ],
-      "totalStats": 680,
-      "grade": "SSR",
-      "pulledAt": "2026-12-21T15:59:05.489Z"
     }
   ],
   "pokemon": {
@@ -5008,10 +5008,10 @@
       "totalStats": 436,
       "grade": "R",
       "pulledAt": "2026-11-24T10:28:33.416Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-24T10:28:33.416Z",
-      "lastPulledAt": "2026-11-24T10:28:33.416Z"
+      "lastPulledAt": "2026-12-24T01:59:40.301Z"
     },
     "880": {
       "id": 880,

@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 440,
-  "updatedAt": "2026-12-25T07:43:56.291Z",
+  "totalPulls": 441,
+  "updatedAt": "2026-12-25T15:15:29.943Z",
   "lastPull": {
-    "id": 94,
-    "name": "gengar",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png",
+    "id": 27,
+    "name": "sandshrew",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/27.png",
     "types": [
-      "ghost",
-      "poison"
+      "ground"
     ],
-    "totalStats": 500,
-    "grade": "SR",
-    "pulledAt": "2026-12-25T07:43:56.291Z"
+    "totalStats": 300,
+    "grade": "N",
+    "pulledAt": "2026-12-25T15:15:29.943Z"
   },
   "pulls": [
+    {
+      "id": 27,
+      "name": "sandshrew",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/27.png",
+      "types": [
+        "ground"
+      ],
+      "totalStats": 300,
+      "grade": "N",
+      "pulledAt": "2026-12-25T15:15:29.943Z"
+    },
     {
       "id": 94,
       "name": "gengar",
@@ -120,18 +130,6 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-12-23T09:42:24.449Z"
-    },
-    {
-      "id": 81,
-      "name": "magnemite",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/81.png",
-      "types": [
-        "electric",
-        "steel"
-      ],
-      "totalStats": 325,
-      "grade": "N",
-      "pulledAt": "2026-12-23T02:57:39.563Z"
     }
   ],
   "pokemon": {
@@ -283,10 +281,10 @@
       "totalStats": 300,
       "grade": "N",
       "pulledAt": "2026-12-06T02:42:50.174Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-06T02:42:50.174Z",
-      "lastPulledAt": "2026-12-06T02:42:50.174Z"
+      "lastPulledAt": "2026-12-25T15:15:29.943Z"
     },
     "28": {
       "id": 28,

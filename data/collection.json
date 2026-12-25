@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 439,
-  "updatedAt": "2026-12-25T01:15:10.375Z",
+  "totalPulls": 440,
+  "updatedAt": "2026-12-25T07:43:56.291Z",
   "lastPull": {
-    "id": 476,
-    "name": "probopass",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/476.png",
+    "id": 94,
+    "name": "gengar",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png",
     "types": [
-      "rock",
-      "steel"
+      "ghost",
+      "poison"
     ],
-    "totalStats": 525,
+    "totalStats": 500,
     "grade": "SR",
-    "pulledAt": "2026-12-25T01:15:10.375Z"
+    "pulledAt": "2026-12-25T07:43:56.291Z"
   },
   "pulls": [
+    {
+      "id": 94,
+      "name": "gengar",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png",
+      "types": [
+        "ghost",
+        "poison"
+      ],
+      "totalStats": 500,
+      "grade": "SR",
+      "pulledAt": "2026-12-25T07:43:56.291Z"
+    },
     {
       "id": 476,
       "name": "probopass",
@@ -120,17 +132,6 @@
       "totalStats": 325,
       "grade": "N",
       "pulledAt": "2026-12-23T02:57:39.563Z"
-    },
-    {
-      "id": 617,
-      "name": "accelgor",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/617.png",
-      "types": [
-        "bug"
-      ],
-      "totalStats": 495,
-      "grade": "R",
-      "pulledAt": "2026-12-22T22:44:07.544Z"
     }
   ],
   "pokemon": {
@@ -593,10 +594,10 @@
       "totalStats": 500,
       "grade": "SR",
       "pulledAt": "2026-09-29T01:28:07.732Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-29T01:28:07.732Z",
-      "lastPulledAt": "2026-09-29T01:28:07.732Z"
+      "lastPulledAt": "2026-12-25T07:43:56.291Z"
     },
     "95": {
       "id": 95,

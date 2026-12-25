@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 438,
-  "updatedAt": "2026-12-24T21:01:52.554Z",
+  "totalPulls": 439,
+  "updatedAt": "2026-12-25T01:15:10.375Z",
   "lastPull": {
-    "id": 606,
-    "name": "beheeyem",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/606.png",
+    "id": 476,
+    "name": "probopass",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/476.png",
     "types": [
-      "psychic"
+      "rock",
+      "steel"
     ],
-    "totalStats": 485,
-    "grade": "R",
-    "pulledAt": "2026-12-24T21:01:52.554Z"
+    "totalStats": 525,
+    "grade": "SR",
+    "pulledAt": "2026-12-25T01:15:10.375Z"
   },
   "pulls": [
+    {
+      "id": 476,
+      "name": "probopass",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/476.png",
+      "types": [
+        "rock",
+        "steel"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-25T01:15:10.375Z"
+    },
     {
       "id": 606,
       "name": "beheeyem",
@@ -118,17 +131,6 @@
       "totalStats": 495,
       "grade": "R",
       "pulledAt": "2026-12-22T22:44:07.544Z"
-    },
-    {
-      "id": 143,
-      "name": "snorlax",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 540,
-      "grade": "SR",
-      "pulledAt": "2026-12-22T17:50:15.259Z"
     }
   ],
   "pokemon": {
@@ -2685,6 +2687,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-25T05:31:12.447Z",
       "lastPulledAt": "2026-09-25T05:31:12.447Z"
+    },
+    "476": {
+      "id": 476,
+      "name": "probopass",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/476.png",
+      "types": [
+        "rock",
+        "steel"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-25T01:15:10.375Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-25T01:15:10.375Z",
+      "lastPulledAt": "2026-12-25T01:15:10.375Z"
     },
     "479": {
       "id": 479,

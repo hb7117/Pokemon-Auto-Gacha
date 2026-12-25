@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 441,
-  "updatedAt": "2026-12-25T15:15:29.943Z",
+  "totalPulls": 442,
+  "updatedAt": "2026-12-25T20:37:45.475Z",
   "lastPull": {
-    "id": 27,
-    "name": "sandshrew",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/27.png",
+    "id": 76,
+    "name": "golem",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/76.png",
     "types": [
+      "rock",
       "ground"
     ],
-    "totalStats": 300,
-    "grade": "N",
-    "pulledAt": "2026-12-25T15:15:29.943Z"
+    "totalStats": 495,
+    "grade": "R",
+    "pulledAt": "2026-12-25T20:37:45.475Z"
   },
   "pulls": [
+    {
+      "id": 76,
+      "name": "golem",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/76.png",
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "totalStats": 495,
+      "grade": "R",
+      "pulledAt": "2026-12-25T20:37:45.475Z"
+    },
     {
       "id": 27,
       "name": "sandshrew",
@@ -118,18 +131,6 @@
       "totalStats": 505,
       "grade": "SR",
       "pulledAt": "2026-12-23T16:53:31.974Z"
-    },
-    {
-      "id": 802,
-      "name": "marshadow",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/802.png",
-      "types": [
-        "fighting",
-        "ghost"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-12-23T09:42:24.449Z"
     }
   ],
   "pokemon": {
@@ -450,10 +451,10 @@
       "totalStats": 495,
       "grade": "R",
       "pulledAt": "2026-11-11T01:22:06.387Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-11T01:22:06.387Z",
-      "lastPulledAt": "2026-11-11T01:22:06.387Z"
+      "lastPulledAt": "2026-12-25T20:37:45.475Z"
     },
     "77": {
       "id": 77,

@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 448,
-  "updatedAt": "2026-12-27T01:41:23.291Z",
+  "totalPulls": 449,
+  "updatedAt": "2026-12-27T07:49:53.522Z",
   "lastPull": {
-    "id": 693,
-    "name": "clawitzer",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/693.png",
+    "id": 7,
+    "name": "squirtle",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png",
     "types": [
       "water"
     ],
-    "totalStats": 500,
-    "grade": "SR",
-    "pulledAt": "2026-12-27T01:41:23.291Z"
+    "totalStats": 314,
+    "grade": "N",
+    "pulledAt": "2026-12-27T07:49:53.522Z"
   },
   "pulls": [
+    {
+      "id": 7,
+      "name": "squirtle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 314,
+      "grade": "N",
+      "pulledAt": "2026-12-27T07:49:53.522Z"
+    },
     {
       "id": 693,
       "name": "clawitzer",
@@ -117,18 +128,6 @@
       "totalStats": 500,
       "grade": "SR",
       "pulledAt": "2026-12-25T07:43:56.291Z"
-    },
-    {
-      "id": 476,
-      "name": "probopass",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/476.png",
-      "types": [
-        "rock",
-        "steel"
-      ],
-      "totalStats": 525,
-      "grade": "SR",
-      "pulledAt": "2026-12-25T01:15:10.375Z"
     }
   ],
   "pokemon": {
@@ -142,10 +141,10 @@
       "totalStats": 314,
       "grade": "N",
       "pulledAt": "2026-11-28T21:25:11.389Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-28T21:25:11.389Z",
-      "lastPulledAt": "2026-11-28T21:25:11.389Z"
+      "lastPulledAt": "2026-12-27T07:49:53.522Z"
     },
     "9": {
       "id": 9,

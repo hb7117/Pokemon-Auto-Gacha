@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 451,
-  "updatedAt": "2026-12-27T19:25:44.762Z",
+  "totalPulls": 452,
+  "updatedAt": "2026-12-27T23:07:10.734Z",
   "lastPull": {
-    "id": 542,
-    "name": "leavanny",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/542.png",
+    "id": 341,
+    "name": "corphish",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/341.png",
     "types": [
-      "bug",
-      "grass"
+      "water"
     ],
-    "totalStats": 500,
-    "grade": "SR",
-    "pulledAt": "2026-12-27T19:25:44.762Z"
+    "totalStats": 308,
+    "grade": "N",
+    "pulledAt": "2026-12-27T23:07:10.734Z"
   },
   "pulls": [
+    {
+      "id": 341,
+      "name": "corphish",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/341.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 308,
+      "grade": "N",
+      "pulledAt": "2026-12-27T23:07:10.734Z"
+    },
     {
       "id": 542,
       "name": "leavanny",
@@ -117,18 +127,6 @@
       "totalStats": 458,
       "grade": "R",
       "pulledAt": "2026-12-26T00:33:50.189Z"
-    },
-    {
-      "id": 76,
-      "name": "golem",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/76.png",
-      "types": [
-        "rock",
-        "ground"
-      ],
-      "totalStats": 495,
-      "grade": "R",
-      "pulledAt": "2026-12-25T20:37:45.475Z"
     }
   ],
   "pokemon": {
@@ -1878,6 +1876,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-26T00:33:50.189Z",
       "lastPulledAt": "2026-12-26T00:33:50.189Z"
+    },
+    "341": {
+      "id": 341,
+      "name": "corphish",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/341.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 308,
+      "grade": "N",
+      "pulledAt": "2026-12-27T23:07:10.734Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-27T23:07:10.734Z",
+      "lastPulledAt": "2026-12-27T23:07:10.734Z"
     },
     "344": {
       "id": 344,

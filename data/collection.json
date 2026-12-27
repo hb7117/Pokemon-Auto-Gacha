@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 449,
-  "updatedAt": "2026-12-27T07:49:53.522Z",
+  "totalPulls": 450,
+  "updatedAt": "2026-12-27T14:52:51.106Z",
   "lastPull": {
-    "id": 7,
-    "name": "squirtle",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png",
+    "id": 182,
+    "name": "bellossom",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/182.png",
     "types": [
-      "water"
+      "grass"
     ],
-    "totalStats": 314,
-    "grade": "N",
-    "pulledAt": "2026-12-27T07:49:53.522Z"
+    "totalStats": 490,
+    "grade": "R",
+    "pulledAt": "2026-12-27T14:52:51.106Z"
   },
   "pulls": [
+    {
+      "id": 182,
+      "name": "bellossom",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/182.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2026-12-27T14:52:51.106Z"
+    },
     {
       "id": 7,
       "name": "squirtle",
@@ -116,18 +127,6 @@
       "totalStats": 300,
       "grade": "N",
       "pulledAt": "2026-12-25T15:15:29.943Z"
-    },
-    {
-      "id": 94,
-      "name": "gengar",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/94.png",
-      "types": [
-        "ghost",
-        "poison"
-      ],
-      "totalStats": 500,
-      "grade": "SR",
-      "pulledAt": "2026-12-25T07:43:56.291Z"
     }
   ],
   "pokemon": {
@@ -1114,10 +1113,10 @@
       "totalStats": 490,
       "grade": "R",
       "pulledAt": "2026-11-27T04:57:35.699Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-27T04:57:35.699Z",
-      "lastPulledAt": "2026-11-27T04:57:35.699Z"
+      "lastPulledAt": "2026-12-27T14:52:51.106Z"
     },
     "183": {
       "id": 183,

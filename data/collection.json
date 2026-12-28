@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 452,
-  "updatedAt": "2026-12-27T23:07:10.734Z",
+  "totalPulls": 453,
+  "updatedAt": "2026-12-28T02:49:26.547Z",
   "lastPull": {
-    "id": 341,
-    "name": "corphish",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/341.png",
+    "id": 955,
+    "name": "flittle",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/955.png",
     "types": [
-      "water"
+      "psychic"
     ],
-    "totalStats": 308,
+    "totalStats": 255,
     "grade": "N",
-    "pulledAt": "2026-12-27T23:07:10.734Z"
+    "pulledAt": "2026-12-28T02:49:26.547Z"
   },
   "pulls": [
+    {
+      "id": 955,
+      "name": "flittle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/955.png",
+      "types": [
+        "psychic"
+      ],
+      "totalStats": 255,
+      "grade": "N",
+      "pulledAt": "2026-12-28T02:49:26.547Z"
+    },
     {
       "id": 341,
       "name": "corphish",
@@ -116,17 +127,6 @@
       "totalStats": 350,
       "grade": "N",
       "pulledAt": "2026-12-26T06:36:07.620Z"
-    },
-    {
-      "id": 336,
-      "name": "seviper",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/336.png",
-      "types": [
-        "poison"
-      ],
-      "totalStats": 458,
-      "grade": "R",
-      "pulledAt": "2026-12-26T00:33:50.189Z"
     }
   ],
   "pokemon": {
@@ -5508,6 +5508,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-19T23:05:43.050Z",
       "lastPulledAt": "2026-10-19T23:05:43.050Z"
+    },
+    "955": {
+      "id": 955,
+      "name": "flittle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/955.png",
+      "types": [
+        "psychic"
+      ],
+      "totalStats": 255,
+      "grade": "N",
+      "pulledAt": "2026-12-28T02:49:26.547Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-28T02:49:26.547Z",
+      "lastPulledAt": "2026-12-28T02:49:26.547Z"
     },
     "958": {
       "id": 958,

@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 453,
-  "updatedAt": "2026-12-28T02:49:26.547Z",
+  "totalPulls": 454,
+  "updatedAt": "2026-12-28T10:28:16.943Z",
   "lastPull": {
-    "id": 955,
-    "name": "flittle",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/955.png",
+    "id": 390,
+    "name": "chimchar",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/390.png",
     "types": [
-      "psychic"
+      "fire"
     ],
-    "totalStats": 255,
+    "totalStats": 309,
     "grade": "N",
-    "pulledAt": "2026-12-28T02:49:26.547Z"
+    "pulledAt": "2026-12-28T10:28:16.943Z"
   },
   "pulls": [
+    {
+      "id": 390,
+      "name": "chimchar",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/390.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 309,
+      "grade": "N",
+      "pulledAt": "2026-12-28T10:28:16.943Z"
+    },
     {
       "id": 955,
       "name": "flittle",
@@ -115,18 +126,6 @@
       "totalStats": 490,
       "grade": "R",
       "pulledAt": "2026-12-26T13:41:36.270Z"
-    },
-    {
-      "id": 627,
-      "name": "rufflet",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/627.png",
-      "types": [
-        "normal",
-        "flying"
-      ],
-      "totalStats": 350,
-      "grade": "N",
-      "pulledAt": "2026-12-26T06:36:07.620Z"
     }
   ],
   "pokemon": {
@@ -2168,6 +2167,21 @@
       "fusionLevel": 1,
       "firstPulledAt": "2026-10-15T20:24:54.633Z",
       "lastPulledAt": "2026-12-13T00:37:02.033Z"
+    },
+    "390": {
+      "id": 390,
+      "name": "chimchar",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/390.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 309,
+      "grade": "N",
+      "pulledAt": "2026-12-28T10:28:16.943Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-28T10:28:16.943Z",
+      "lastPulledAt": "2026-12-28T10:28:16.943Z"
     },
     "393": {
       "id": 393,

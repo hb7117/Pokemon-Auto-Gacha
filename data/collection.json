@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 454,
-  "updatedAt": "2026-12-28T10:28:16.943Z",
+  "totalPulls": 455,
+  "updatedAt": "2026-12-28T21:01:36.149Z",
   "lastPull": {
-    "id": 390,
-    "name": "chimchar",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/390.png",
+    "id": 868,
+    "name": "milcery",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/868.png",
     "types": [
-      "fire"
+      "fairy"
     ],
-    "totalStats": 309,
+    "totalStats": 270,
     "grade": "N",
-    "pulledAt": "2026-12-28T10:28:16.943Z"
+    "pulledAt": "2026-12-28T21:01:36.149Z"
   },
   "pulls": [
+    {
+      "id": 868,
+      "name": "milcery",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/868.png",
+      "types": [
+        "fairy"
+      ],
+      "totalStats": 270,
+      "grade": "N",
+      "pulledAt": "2026-12-28T21:01:36.149Z"
+    },
     {
       "id": 390,
       "name": "chimchar",
@@ -115,17 +126,6 @@
       "totalStats": 530,
       "grade": "SR",
       "pulledAt": "2026-12-26T18:28:00.729Z"
-    },
-    {
-      "id": 766,
-      "name": "passimian",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/766.png",
-      "types": [
-        "fighting"
-      ],
-      "totalStats": 490,
-      "grade": "R",
-      "pulledAt": "2026-12-26T13:41:36.270Z"
     }
   ],
   "pokemon": {
@@ -5099,6 +5099,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-11T21:51:49.704Z",
       "lastPulledAt": "2026-10-11T21:51:49.704Z"
+    },
+    "868": {
+      "id": 868,
+      "name": "milcery",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/868.png",
+      "types": [
+        "fairy"
+      ],
+      "totalStats": 270,
+      "grade": "N",
+      "pulledAt": "2026-12-28T21:01:36.149Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-28T21:01:36.149Z",
+      "lastPulledAt": "2026-12-28T21:01:36.149Z"
     },
     "870": {
       "id": 870,

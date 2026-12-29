@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 456,
-  "updatedAt": "2026-12-29T03:38:34.288Z",
+  "totalPulls": 457,
+  "updatedAt": "2026-12-29T11:39:47.184Z",
   "lastPull": {
-    "id": 718,
-    "name": "zygarde-50",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/718.png",
+    "id": 471,
+    "name": "glaceon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/471.png",
     "types": [
-      "dragon",
-      "ground"
+      "ice"
     ],
-    "totalStats": 600,
-    "grade": "SSR",
-    "pulledAt": "2026-12-29T03:38:34.288Z"
+    "totalStats": 525,
+    "grade": "SR",
+    "pulledAt": "2026-12-29T11:39:47.184Z"
   },
   "pulls": [
+    {
+      "id": 471,
+      "name": "glaceon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/471.png",
+      "types": [
+        "ice"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-29T11:39:47.184Z"
+    },
     {
       "id": 718,
       "name": "zygarde-50",
@@ -115,18 +125,6 @@
       "totalStats": 500,
       "grade": "SR",
       "pulledAt": "2026-12-27T01:41:23.291Z"
-    },
-    {
-      "id": 380,
-      "name": "latias",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/380.png",
-      "types": [
-        "dragon",
-        "psychic"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-12-26T22:17:31.578Z"
     }
   ],
   "pokemon": {
@@ -2740,10 +2738,10 @@
       "totalStats": 525,
       "grade": "SR",
       "pulledAt": "2026-09-25T05:31:12.447Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-25T05:31:12.447Z",
-      "lastPulledAt": "2026-09-25T05:31:12.447Z"
+      "lastPulledAt": "2026-12-29T11:39:47.184Z"
     },
     "476": {
       "id": 476,

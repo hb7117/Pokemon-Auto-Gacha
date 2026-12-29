@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 455,
-  "updatedAt": "2026-12-28T21:01:36.149Z",
+  "totalPulls": 456,
+  "updatedAt": "2026-12-29T03:38:34.288Z",
   "lastPull": {
-    "id": 868,
-    "name": "milcery",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/868.png",
+    "id": 718,
+    "name": "zygarde-50",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/718.png",
     "types": [
-      "fairy"
+      "dragon",
+      "ground"
     ],
-    "totalStats": 270,
-    "grade": "N",
-    "pulledAt": "2026-12-28T21:01:36.149Z"
+    "totalStats": 600,
+    "grade": "SSR",
+    "pulledAt": "2026-12-29T03:38:34.288Z"
   },
   "pulls": [
+    {
+      "id": 718,
+      "name": "zygarde-50",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/718.png",
+      "types": [
+        "dragon",
+        "ground"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-12-29T03:38:34.288Z"
+    },
     {
       "id": 868,
       "name": "milcery",
@@ -114,18 +127,6 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-12-26T22:17:31.578Z"
-    },
-    {
-      "id": 911,
-      "name": "skeledirge",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/911.png",
-      "types": [
-        "fire",
-        "ghost"
-      ],
-      "totalStats": 530,
-      "grade": "SR",
-      "pulledAt": "2026-12-26T18:28:00.729Z"
     }
   ],
   "pokemon": {
@@ -4242,10 +4243,10 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-09-20T23:50:28.358Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-20T23:50:28.358Z",
-      "lastPulledAt": "2026-09-20T23:50:28.358Z"
+      "lastPulledAt": "2026-12-29T03:38:34.288Z"
     },
     "721": {
       "id": 721,

@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 460,
-  "updatedAt": "2026-12-30T07:12:56.025Z",
+  "totalPulls": 461,
+  "updatedAt": "2026-12-30T15:16:43.923Z",
   "lastPull": {
-    "id": 820,
-    "name": "greedent",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/820.png",
+    "id": 504,
+    "name": "patrat",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/504.png",
     "types": [
       "normal"
     ],
-    "totalStats": 460,
-    "grade": "R",
-    "pulledAt": "2026-12-30T07:12:56.025Z"
+    "totalStats": 255,
+    "grade": "N",
+    "pulledAt": "2026-12-30T15:16:43.923Z"
   },
   "pulls": [
+    {
+      "id": 504,
+      "name": "patrat",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/504.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 255,
+      "grade": "N",
+      "pulledAt": "2026-12-30T15:16:43.923Z"
+    },
     {
       "id": 820,
       "name": "greedent",
@@ -114,18 +125,6 @@
       "totalStats": 308,
       "grade": "N",
       "pulledAt": "2026-12-27T23:07:10.734Z"
-    },
-    {
-      "id": 542,
-      "name": "leavanny",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/542.png",
-      "types": [
-        "bug",
-        "grass"
-      ],
-      "totalStats": 500,
-      "grade": "SR",
-      "pulledAt": "2026-12-27T19:25:44.762Z"
     }
   ],
   "pokemon": {
@@ -2975,6 +2974,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-25T22:47:04.192Z",
       "lastPulledAt": "2026-09-25T22:47:04.192Z"
+    },
+    "504": {
+      "id": 504,
+      "name": "patrat",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/504.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 255,
+      "grade": "N",
+      "pulledAt": "2026-12-30T15:16:43.923Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-30T15:16:43.923Z",
+      "lastPulledAt": "2026-12-30T15:16:43.923Z"
     },
     "509": {
       "id": 509,

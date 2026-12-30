@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 461,
-  "updatedAt": "2026-12-30T15:16:43.923Z",
+  "totalPulls": 462,
+  "updatedAt": "2026-12-30T21:28:25.860Z",
   "lastPull": {
-    "id": 504,
-    "name": "patrat",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/504.png",
+    "id": 833,
+    "name": "chewtle",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/833.png",
     "types": [
-      "normal"
+      "water"
     ],
-    "totalStats": 255,
+    "totalStats": 284,
     "grade": "N",
-    "pulledAt": "2026-12-30T15:16:43.923Z"
+    "pulledAt": "2026-12-30T21:28:25.860Z"
   },
   "pulls": [
+    {
+      "id": 833,
+      "name": "chewtle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/833.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 284,
+      "grade": "N",
+      "pulledAt": "2026-12-30T21:28:25.860Z"
+    },
     {
       "id": 504,
       "name": "patrat",
@@ -114,17 +125,6 @@
       "totalStats": 255,
       "grade": "N",
       "pulledAt": "2026-12-28T02:49:26.547Z"
-    },
-    {
-      "id": 341,
-      "name": "corphish",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/341.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 308,
-      "grade": "N",
-      "pulledAt": "2026-12-27T23:07:10.734Z"
     }
   ],
   "pokemon": {
@@ -4925,6 +4925,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-26T00:57:12.993Z",
       "lastPulledAt": "2026-09-26T00:57:12.993Z"
+    },
+    "833": {
+      "id": 833,
+      "name": "chewtle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/833.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 284,
+      "grade": "N",
+      "pulledAt": "2026-12-30T21:28:25.860Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-30T21:28:25.860Z",
+      "lastPulledAt": "2026-12-30T21:28:25.860Z"
     },
     "834": {
       "id": 834,

@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 462,
-  "updatedAt": "2026-12-30T21:28:25.860Z",
+  "totalPulls": 463,
+  "updatedAt": "2026-12-31T01:52:06.177Z",
   "lastPull": {
-    "id": 833,
-    "name": "chewtle",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/833.png",
+    "id": 453,
+    "name": "croagunk",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/453.png",
     "types": [
-      "water"
+      "poison",
+      "fighting"
     ],
-    "totalStats": 284,
+    "totalStats": 300,
     "grade": "N",
-    "pulledAt": "2026-12-30T21:28:25.860Z"
+    "pulledAt": "2026-12-31T01:52:06.177Z"
   },
   "pulls": [
+    {
+      "id": 453,
+      "name": "croagunk",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/453.png",
+      "types": [
+        "poison",
+        "fighting"
+      ],
+      "totalStats": 300,
+      "grade": "N",
+      "pulledAt": "2026-12-31T01:52:06.177Z"
+    },
     {
       "id": 833,
       "name": "chewtle",
@@ -114,17 +127,6 @@
       "totalStats": 309,
       "grade": "N",
       "pulledAt": "2026-12-28T10:28:16.943Z"
-    },
-    {
-      "id": 955,
-      "name": "flittle",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/955.png",
-      "types": [
-        "psychic"
-      ],
-      "totalStats": 255,
-      "grade": "N",
-      "pulledAt": "2026-12-28T02:49:26.547Z"
     }
   ],
   "pokemon": {
@@ -2632,6 +2634,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-18T18:49:27.027Z",
       "lastPulledAt": "2026-12-18T18:49:27.027Z"
+    },
+    "453": {
+      "id": 453,
+      "name": "croagunk",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/453.png",
+      "types": [
+        "poison",
+        "fighting"
+      ],
+      "totalStats": 300,
+      "grade": "N",
+      "pulledAt": "2026-12-31T01:52:06.177Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-31T01:52:06.177Z",
+      "lastPulledAt": "2026-12-31T01:52:06.177Z"
     },
     "459": {
       "id": 459,

@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 464,
-  "updatedAt": "2026-12-31T08:57:21.164Z",
+  "totalPulls": 465,
+  "updatedAt": "2026-12-31T17:01:21.060Z",
   "lastPull": {
-    "id": 364,
-    "name": "sealeo",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/364.png",
+    "id": 757,
+    "name": "salandit",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/757.png",
     "types": [
-      "ice",
-      "water"
+      "poison",
+      "fire"
     ],
-    "totalStats": 410,
-    "grade": "R",
-    "pulledAt": "2026-12-31T08:57:21.164Z"
+    "totalStats": 320,
+    "grade": "N",
+    "pulledAt": "2026-12-31T17:01:21.060Z"
   },
   "pulls": [
+    {
+      "id": 757,
+      "name": "salandit",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/757.png",
+      "types": [
+        "poison",
+        "fire"
+      ],
+      "totalStats": 320,
+      "grade": "N",
+      "pulledAt": "2026-12-31T17:01:21.060Z"
+    },
     {
       "id": 364,
       "name": "sealeo",
@@ -117,17 +129,6 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-12-29T03:38:34.288Z"
-    },
-    {
-      "id": 868,
-      "name": "milcery",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/868.png",
-      "types": [
-        "fairy"
-      ],
-      "totalStats": 270,
-      "grade": "N",
-      "pulledAt": "2026-12-28T21:01:36.149Z"
     }
   ],
   "pokemon": {
@@ -4481,6 +4482,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-20T12:18:23.199Z",
       "lastPulledAt": "2026-10-20T12:18:23.199Z"
+    },
+    "757": {
+      "id": 757,
+      "name": "salandit",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/757.png",
+      "types": [
+        "poison",
+        "fire"
+      ],
+      "totalStats": 320,
+      "grade": "N",
+      "pulledAt": "2026-12-31T17:01:21.060Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-31T17:01:21.060Z",
+      "lastPulledAt": "2026-12-31T17:01:21.060Z"
     },
     "759": {
       "id": 759,

@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 463,
-  "updatedAt": "2026-12-31T01:52:06.177Z",
+  "totalPulls": 464,
+  "updatedAt": "2026-12-31T08:57:21.164Z",
   "lastPull": {
-    "id": 453,
-    "name": "croagunk",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/453.png",
+    "id": 364,
+    "name": "sealeo",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/364.png",
     "types": [
-      "poison",
-      "fighting"
+      "ice",
+      "water"
     ],
-    "totalStats": 300,
-    "grade": "N",
-    "pulledAt": "2026-12-31T01:52:06.177Z"
+    "totalStats": 410,
+    "grade": "R",
+    "pulledAt": "2026-12-31T08:57:21.164Z"
   },
   "pulls": [
+    {
+      "id": 364,
+      "name": "sealeo",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/364.png",
+      "types": [
+        "ice",
+        "water"
+      ],
+      "totalStats": 410,
+      "grade": "R",
+      "pulledAt": "2026-12-31T08:57:21.164Z"
+    },
     {
       "id": 453,
       "name": "croagunk",
@@ -116,17 +128,6 @@
       "totalStats": 270,
       "grade": "N",
       "pulledAt": "2026-12-28T21:01:36.149Z"
-    },
-    {
-      "id": 390,
-      "name": "chimchar",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/390.png",
-      "types": [
-        "fire"
-      ],
-      "totalStats": 309,
-      "grade": "N",
-      "pulledAt": "2026-12-28T10:28:16.943Z"
     }
   ],
   "pokemon": {
@@ -2044,6 +2045,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-07T20:11:30.296Z",
       "lastPulledAt": "2026-11-07T20:11:30.296Z"
+    },
+    "364": {
+      "id": 364,
+      "name": "sealeo",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/364.png",
+      "types": [
+        "ice",
+        "water"
+      ],
+      "totalStats": 410,
+      "grade": "R",
+      "pulledAt": "2026-12-31T08:57:21.164Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-31T08:57:21.164Z",
+      "lastPulledAt": "2026-12-31T08:57:21.164Z"
     },
     "366": {
       "id": 366,

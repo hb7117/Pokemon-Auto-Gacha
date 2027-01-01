@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 466,
-  "updatedAt": "2026-12-31T22:37:42.709Z",
+  "totalPulls": 467,
+  "updatedAt": "2027-01-01T03:14:02.399Z",
   "lastPull": {
-    "id": 743,
-    "name": "ribombee",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/743.png",
+    "id": 62,
+    "name": "poliwrath",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/62.png",
     "types": [
-      "bug",
-      "fairy"
+      "water",
+      "fighting"
     ],
-    "totalStats": 464,
-    "grade": "R",
-    "pulledAt": "2026-12-31T22:37:42.709Z"
+    "totalStats": 510,
+    "grade": "SR",
+    "pulledAt": "2027-01-01T03:14:02.399Z"
   },
   "pulls": [
+    {
+      "id": 62,
+      "name": "poliwrath",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/62.png",
+      "types": [
+        "water",
+        "fighting"
+      ],
+      "totalStats": 510,
+      "grade": "SR",
+      "pulledAt": "2027-01-01T03:14:02.399Z"
+    },
     {
       "id": 743,
       "name": "ribombee",
@@ -118,17 +130,6 @@
       "totalStats": 323,
       "grade": "N",
       "pulledAt": "2026-12-29T19:09:07.355Z"
-    },
-    {
-      "id": 471,
-      "name": "glaceon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/471.png",
-      "types": [
-        "ice"
-      ],
-      "totalStats": 525,
-      "grade": "SR",
-      "pulledAt": "2026-12-29T11:39:47.184Z"
     }
   ],
   "pokemon": {
@@ -421,6 +422,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-29T07:24:00.812Z",
       "lastPulledAt": "2026-11-11T16:05:31.398Z"
+    },
+    "62": {
+      "id": 62,
+      "name": "poliwrath",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/62.png",
+      "types": [
+        "water",
+        "fighting"
+      ],
+      "totalStats": 510,
+      "grade": "SR",
+      "pulledAt": "2027-01-01T03:14:02.399Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2027-01-01T03:14:02.399Z",
+      "lastPulledAt": "2027-01-01T03:14:02.399Z"
     },
     "66": {
       "id": 66,

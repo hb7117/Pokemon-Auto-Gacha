@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 467,
-  "updatedAt": "2027-01-01T03:14:02.399Z",
+  "totalPulls": 468,
+  "updatedAt": "2027-01-01T11:20:49.667Z",
   "lastPull": {
-    "id": 62,
-    "name": "poliwrath",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/62.png",
+    "id": 505,
+    "name": "watchog",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/505.png",
     "types": [
-      "water",
-      "fighting"
+      "normal"
     ],
-    "totalStats": 510,
-    "grade": "SR",
-    "pulledAt": "2027-01-01T03:14:02.399Z"
+    "totalStats": 420,
+    "grade": "R",
+    "pulledAt": "2027-01-01T11:20:49.667Z"
   },
   "pulls": [
+    {
+      "id": 505,
+      "name": "watchog",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/505.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 420,
+      "grade": "R",
+      "pulledAt": "2027-01-01T11:20:49.667Z"
+    },
     {
       "id": 62,
       "name": "poliwrath",
@@ -119,17 +129,6 @@
       "totalStats": 485,
       "grade": "R",
       "pulledAt": "2026-12-30T00:35:26.136Z"
-    },
-    {
-      "id": 35,
-      "name": "clefairy",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/35.png",
-      "types": [
-        "fairy"
-      ],
-      "totalStats": 323,
-      "grade": "N",
-      "pulledAt": "2026-12-29T19:09:07.355Z"
     }
   ],
   "pokemon": {
@@ -3042,6 +3041,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-30T15:16:43.923Z",
       "lastPulledAt": "2026-12-30T15:16:43.923Z"
+    },
+    "505": {
+      "id": 505,
+      "name": "watchog",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/505.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 420,
+      "grade": "R",
+      "pulledAt": "2027-01-01T11:20:49.667Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2027-01-01T11:20:49.667Z",
+      "lastPulledAt": "2027-01-01T11:20:49.667Z"
     },
     "509": {
       "id": 509,

@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 471,
-  "updatedAt": "2027-01-02T07:02:47.326Z",
+  "totalPulls": 472,
+  "updatedAt": "2027-01-02T14:24:21.464Z",
   "lastPull": {
-    "id": 897,
-    "name": "spectrier",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/897.png",
+    "id": 369,
+    "name": "relicanth",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/369.png",
     "types": [
-      "ghost"
+      "water",
+      "rock"
     ],
-    "totalStats": 580,
-    "grade": "SR",
-    "pulledAt": "2027-01-02T07:02:47.326Z"
+    "totalStats": 485,
+    "grade": "R",
+    "pulledAt": "2027-01-02T14:24:21.464Z"
   },
   "pulls": [
+    {
+      "id": 369,
+      "name": "relicanth",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/369.png",
+      "types": [
+        "water",
+        "rock"
+      ],
+      "totalStats": 485,
+      "grade": "R",
+      "pulledAt": "2027-01-02T14:24:21.464Z"
+    },
     {
       "id": 897,
       "name": "spectrier",
@@ -117,17 +130,6 @@
       "totalStats": 300,
       "grade": "N",
       "pulledAt": "2026-12-31T01:52:06.177Z"
-    },
-    {
-      "id": 833,
-      "name": "chewtle",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/833.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 284,
-      "grade": "N",
-      "pulledAt": "2026-12-30T21:28:25.860Z"
     }
   ],
   "pokemon": {
@@ -2092,6 +2094,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-02T19:50:33.014Z",
       "lastPulledAt": "2026-11-02T19:50:33.014Z"
+    },
+    "369": {
+      "id": 369,
+      "name": "relicanth",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/369.png",
+      "types": [
+        "water",
+        "rock"
+      ],
+      "totalStats": 485,
+      "grade": "R",
+      "pulledAt": "2027-01-02T14:24:21.464Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2027-01-02T14:24:21.464Z",
+      "lastPulledAt": "2027-01-02T14:24:21.464Z"
     },
     "372": {
       "id": 372,

@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 469,
-  "updatedAt": "2027-01-01T18:57:42.189Z",
+  "totalPulls": 470,
+  "updatedAt": "2027-01-02T00:31:19.453Z",
   "lastPull": {
-    "id": 891,
-    "name": "kubfu",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/891.png",
+    "id": 617,
+    "name": "accelgor",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/617.png",
     "types": [
-      "fighting"
+      "bug"
     ],
-    "totalStats": 385,
-    "grade": "N",
-    "pulledAt": "2027-01-01T18:57:42.189Z"
+    "totalStats": 495,
+    "grade": "R",
+    "pulledAt": "2027-01-02T00:31:19.453Z"
   },
   "pulls": [
+    {
+      "id": 617,
+      "name": "accelgor",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/617.png",
+      "types": [
+        "bug"
+      ],
+      "totalStats": 495,
+      "grade": "R",
+      "pulledAt": "2027-01-02T00:31:19.453Z"
+    },
     {
       "id": 891,
       "name": "kubfu",
@@ -117,17 +128,6 @@
       "totalStats": 255,
       "grade": "N",
       "pulledAt": "2026-12-30T15:16:43.923Z"
-    },
-    {
-      "id": 820,
-      "name": "greedent",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/820.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 460,
-      "grade": "R",
-      "pulledAt": "2026-12-30T07:12:56.025Z"
     }
   ],
   "pokemon": {
@@ -3712,10 +3712,10 @@
       "totalStats": 495,
       "grade": "R",
       "pulledAt": "2026-12-22T22:44:07.544Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-22T22:44:07.544Z",
-      "lastPulledAt": "2026-12-22T22:44:07.544Z"
+      "lastPulledAt": "2027-01-02T00:31:19.453Z"
     },
     "618": {
       "id": 618,
